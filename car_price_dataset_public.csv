@@ -1,0 +1,1801 @@
+Car_ID,Brand,Model_Year,Engine_Size,Fuel_Type,Transmission,Mileage,Doors,Owner_Count,Horsepower,Price
+969,Toyota,2023,,Petrol,Manual,999999,4,,295,56855.7
+241,Tesla,2015,3.5,Diesel,Manual,197593,4,,100,41642.35
+820,Honda,2022,4.4,Diesel,Manual,,,4,,64103.2
+693,Tesla,,3.7,Hybrid,Automatic,171590,4,,363,52593.5
+421,Tesla,2007,3.3,Hybrid,Manual,181443,2,1,,30346.85
+1086,BMW,2007,2.3,Petrol,Manual,134651,,1,243,38877.45
+1999,BMW,2020,4.4,Diesel,Automatic,,,1,186,53222.65
+366,Hyundai,2022,4.3,Petrol,Automatic,99348,4,4,,61249.6
+1023,Tesla,,,Petrol,Manual,36541,3,1,279,53309.95
+1241,Ford,2010,4.9,Electric,Manual,60659,,3,89,44583.05
+589,BMW,2019,3.2,Petrol,Manual,136743,4,4,,51035.85
+737,Ford,2018,,Electric,Manual,61361,3,,,42161.95
+1762,Tesla,2021,1,Diesel,Manual,87643,4,4,,39369.85
+942,Tesla,2009,,Electric,Automatic,27394,3,3,86,27034.3
+72,Tesla,2009,,Petrol,Manual,55575,,3,314,51605.25
+1408,Honda,2005,2700 cc,Petrol,Automatic,12942,,2,159,39138.9
+260,Toyota,2020,3.5,Electric,Manual,161359,4,4,5000,52449.05
+52,Honda,2020,2.2,Diesel,Manual,86406,2,3,164,44544.7
+199,BMW,2005,4,Hybrid,Automatic,9507,4,4,210,47091.65
+1789,Ford,,,Electric,Manual,82108,4,2,,40493.6
+651,Honda,2011,4.6,Electric,Automatic,110338,3,1,278,54129.1
+333,Hyundai,2013,3.3,Petrol,Automatic,,3,3,152,41111.3
+1360,Ford,2008,1.7,Electric,Manual,180536,,3,214,26968.2
+594,Tesla,15,,Hybrid,Manual,56012,4,3,5000,39468.4
+1392,Hyundai,2018,,Hybrid,Automatic,174564,3,2,,42510.8
+1801,Toyota,,4.4,electric,Automatic,30921,4,3,202,60711.95
+1315,BMW,2019,2.9,Diesel,Manual,89106,3,1,262,0
+1112,Toyota,,,Electric,Automatic,164236,3,3,226,37534.2
+1007,BMW,12,2,Electric,Automatic,,2,3,,35007.7
+1327,Hyundai,2023,1.2,Petrol,Manual,117454,2,,397,53548.3
+427,Honda,2019,2.6,Electric,Automatic,80117,,,182,48797.15
+1559,BMW,,,Petrol,Automatic,198209,3,1,172,35597.55
+1294,Tesla,2017,4000 cc,Diesel,Manual,6995,,2,344,63310.25
+591,Tesla,2011,3600 cc,Petrol,Automatic,190151,,2,85,35402.45
+1958,Honda,,4900 cc,Diesel,Automatic,86481,3,3,278,61632.95
+1977,Tesla,2017,1.6,hybrid,Manual,29741,3,1,230,47972.95
+1133,BMW,,1.5,Electric,Automatic,108509,3,1,352,49299.55
+986,Honda,2019,,ELECTRIC,Manual,43619,,3,,53787.05
+399,Toyota,,5,PETROL,Automatic,,3,4,,57510.8
+1512,Honda,2006,4.4,Diesel,Automatic,132424,,3,377,0
+437,Ford,2007,3.6,Diesel,Automatic,131244,,,,41454.8
+193,Tesla,2023,3000 cc,PETROL,Manual,,4,1,120,52606.15
+1436,Toyota,2011,2.6,Petrol,Automatic,143709,3,1,203,40104.55
+615,Hyundai,2013,4500 cc,Diesel,Manual,142682,3,1,171,47419.9
+1494,BMW,2023,2200 cc,hybrid,Manual,142098,,,,51631.1
+577,BMW,2012,2.3,Petrol,Manual,148670,3,4,272,40004.5
+987,Toyota,22,2.8,Electric,Automatic,12032,3,3,147,51131.4
+1433,Hyundai,,,ELECTRIC,Automatic,153743,3,2,365,65440.85
+707,Hyundai,,2.2,Electric,Manual,93027,4,4,5000,38877.65
+1259,Ford,8,1.2,Hybrid,Manual,,3,4,,29564.25
+142,Honda,10,3.5,Diesel,Manual,168944,4,4,266,41296.8
+1358,Toyota,2021,1.3,Hybrid,Manual,65520,4,3,398,53190
+3,BMW,,2.2,Diesel,Manual,74672,3,2,333,41894.4
+1222,Honda,2011,3.8,Diesel,Automatic,999999,,4,328,48221.85
+1870,Ford,2007,,Petrol,Manual,77788,3,3,5000,49445.6
+1623,Ford,2009,2.2,Diesel,Manual,98590,,2,309,40561.5
+340,Tesla,2010,2.3,Petrol,Automatic,,3,4,,41516.15
+1770,Toyota,2014,,Petrol,Automatic,5569,3,,371,53959.55
+1537,Honda,,4200 cc,Petrol,Manual,47459,3,1,,44632.05
+484,Tesla,2009,4.5,DIESEL,Manual,61221,,,90,43359.95
+266,Toyota,17,4300 cc,ELECTRIC,Automatic,,2,3,367,62628.6
+377,Honda,2006,4500 cc,Petrol,Automatic,18092,,1,241,54198.4
+742,Ford,2008,4.6,Petrol,Automatic,51728,3,,,63143.6
+1014,Hyundai,,3.7,Diesel,Automatic,42763,4,4,354,59506.85
+440,Tesla,,,Diesel,Automatic,196758,,4,243,39902.1
+272,Ford,2011,2.8,Electric,Automatic,52780,3,1,264,47700
+185,Toyota,2008,2300 cc,Diesel,Automatic,,4,,178,34080.3
+940,Honda,2020,1.7,Diesel,Automatic,154598,,,319,49241.1
+245,Ford,2008,,Diesel,Manual,190616,,4,104,21838.2
+932,Ford,,4,Petrol,Manual,,3,1,,61995.45
+446,Hyundai,19,4.8,hybrid,Manual,139847,,,88,48434.65
+597,Tesla,2012,1.7,Diesel,Automatic,6074,,4,182,38018.3
+818,Toyota,2008,2.9,Electric,Manual,78551,4,1,115,38930.45
+1273,Ford,7,3900 cc,Hybrid,Manual,113943,4,3,362,48770.85
+1677,BMW,19,2.6,ELECTRIC,Automatic,,4,4,263,0
+487,Tesla,,1.8,Diesel,Automatic,170418,,2,,43279.1
+681,Honda,2007,1100 cc,Hybrid,Manual,,4,2,114,31366.7
+416,BMW,2013,4300 cc,Diesel,Automatic,70792,,,140,51222.4
+274,Toyota,11,4.4,Petrol,Automatic,47503,3,1,375,62133.85
+1472,Ford,2006,,Diesel,Automatic,37705,2,3,348,42942.75
+1830,BMW,2008,1.2,Electric,Automatic,52006,,1,,30355.7
+1455,BMW,2006,,Electric,Manual,,4,4,210,27120.1
+251,Ford,2023,4.6,Hybrid,Automatic,147744,,3,169,55865.8
+414,Honda,17,4,Electric,Automatic,192840,,1,349,55364
+1386,Honda,19,4.8,Diesel,Manual,149867,2,1,241,61136.65
+1308,BMW,,3.9,Diesel,Manual,119930,4,,373,48207.5
+716,Ford,2010,2.5,Diesel,Manual,144045,4,1,201,39206.75
+311,BMW,2007,4.1,Petrol,Automatic,24797,4,4,319,52751.15
+927,Tesla,2011,3.2,Electric,Automatic,147513,2,,261,45767.35
+382,Honda,2017,2.3,Diesel,Automatic,95751,,4,178,38734.45
+1566,Hyundai,2016,4,Petrol,Automatic,70018,,2,162,52256.1
+426,Ford,15,3.8,petrol,Automatic,84803,3,3,288,52569.85
+1875,Toyota,2013,1.7,Diesel,Automatic,,3,3,310,40681.6
+533,BMW,2017,4.2,Electric,Manual,,2,,370,66138.15
+753,Ford,,3.9,Hybrid,Automatic,,,,86,44665.05
+766,Honda,2013,,DIESEL,Automatic,27024,3,,87,43669.8
+1357,Honda,2009,3.7,HYBRID,Automatic,,2,3,355,53267.35
+409,Tesla,2006,3.6,Petrol,Manual,74687,3,,279,46819.65
+1615,Hyundai,2017,3.8,Hybrid,Automatic,37833,,1,257,60252.35
+695,Ford,2017,4.4,petrol,Automatic,101748,3,,357,65616.6
+1739,BMW,2015,1200 cc,Electric,Automatic,20052,4,2,271,43174.4
+549,Honda,2017,,Petrol,Manual,17975,,,5000,48766.25
+937,Ford,2005,1.1,Electric,Automatic,76939,4,3,101,23833.05
+1390,Toyota,2021,1.7,Electric,Automatic,75467,2,2,391,52187.65
+1608,Hyundai,,4.2,Electric,Manual,171415,4,4,345,53952.25
+1940,Toyota,,4.2,Electric,Automatic,179297,4,4,381,48371.15
+1482,Honda,2019,2000 cc,Diesel,Manual,97307,4,3,115,41378.65
+183,BMW,10,,Electric,Automatic,91713,3,3,5000,44894.35
+1941,Honda,10,4.4,Petrol,Manual,196082,4,,75,35394.9
+1161,Tesla,2011,1.4,Diesel,Manual,118561,2,1,85,29599.95
+171,Ford,2010,,Hybrid,Automatic,73049,2,1,86,44086.55
+293,Ford,20,5,Electric,Manual,135156,4,,357,65391.2
+562,Honda,,2.3,petrol,Manual,36568,2,2,221,45506.6
+1457,Ford,2018,2.6,Electric,Automatic,,4,4,101,44897.65
+1877,Hyundai,2009,4.5,Electric,Manual,98948,4,,,49917.6
+1652,Toyota,2005,3,hybrid,Manual,166929,4,1,242,38945.55
+850,Honda,2011,2600 cc,diesel,Manual,47678,2,,178,43781.1
+273,Honda,2017,1.7,Petrol,Manual,193210,,3,80,30810.5
+1550,BMW,21,4.7,Diesel,Automatic,186601,3,3,111,51687.95
+1035,Ford,2023,3.5,Diesel,Automatic,74487,,2,,62032.65
+1744,Ford,,,Petrol,Manual,153346,3,,87,36356.7
+372,Hyundai,,,ELECTRIC,Automatic,140797,,3,126,36478.15
+1670,Honda,8,3700 cc,Hybrid,Automatic,,3,1,224,-10000
+722,Toyota,,1.6,ELECTRIC,Automatic,167357,,4,158,26532.15
+734,Hyundai,2023,4,Electric,Manual,90053,3,4,,54567.35
+778,BMW,2017,,Electric,Automatic,140607,2,2,337,56620.65
+519,Ford,2009,4,PETROL,Automatic,130291,2,1,91,42514.45
+335,Tesla,2015,1600 cc,HYBRID,Manual,137631,4,1,203,38232.45
+846,Tesla,2005,3.6,Electric,Automatic,55613,3,4,313,47946.35
+1252,BMW,7,1.5,Petrol,Automatic,,4,2,399,41983.6
+1053,BMW,2023,,Diesel,Manual,116193,4,4,,46974.35
+1924,BMW,2008,4.8,Diesel,Automatic,150251,,2,169,45182.45
+16,Ford,2023,1.2,Hybrid,Automatic,75864,2,3,226,46896.8
+708,Tesla,2023,2400 cc,Hybrid,Automatic,160260,3,1,274,50892
+901,Hyundai,2010,,Electric,Automatic,,2,1,390,-10000
+1980,Ford,2023,3900 cc,Petrol,Manual,177614,,,144,49746.3
+1573,Honda,2013,2.2,HYBRID,Manual,98743,3,3,315,0
+904,Ford,2015,1,Hybrid,Automatic,192588,3,4,,24942.6
+466,Honda,,4.4,ELECTRIC,Automatic,136066,3,2,188,45032.7
+1978,BMW,2020,3.9,Diesel,Automatic,124720,3,3,140,49082
+200,Tesla,2016,2800 cc,Petrol,Automatic,108134,2,4,258,45068.3
+1207,Toyota,,4.3,Diesel,Manual,180778,3,1,,47515.1
+1056,BMW,10,4.5,Diesel,Manual,109205,3,,172,49003.75
+1132,Tesla,5,2.4,Electric,Automatic,,2,,,-10000
+1380,Toyota,,1.4,Electric,Automatic,163145,,1,354,45894.75
+999,Toyota,2006,2.6,Diesel,Manual,177751,3,,230,35503.45
+728,BMW,2007,3.6,Petrol,Automatic,21911,,1,77,41790.45
+1772,Toyota,2008,1.3,Diesel,Manual,72509,3,2,313,-10000
+1910,Toyota,2006,4,Hybrid,Automatic,170355,,3,244,43059.25
+1822,Honda,13,,Electric,Automatic,88071,4,2,,55149.45
+568,Ford,2021,1800 cc,Petrol,Manual,112460,2,4,270,45123
+44,BMW,2017,2.1,Electric,Automatic,134560,4,3,,46809
+275,Ford,21,,Petrol,Automatic,62893,3,4,191,56563.35
+1097,Toyota,2017,3.7,Petrol,Manual,44199,3,4,,50229.05
+102,Toyota,2021,3.6,Diesel,Automatic,118766,3,1,272,57016.7
+1232,Hyundai,2013,3.7,Hybrid,Automatic,,2,3,172,43069.9
+1722,Hyundai,2010,1500 cc,Hybrid,Manual,189951,2,1,5000,31133.45
+1833,Hyundai,2023,4.8,Diesel,Manual,,2,4,,63551.95
+108,BMW,,,Petrol,Automatic,49225,,1,345,66928.75
+1618,Hyundai,2016,2300 cc,Electric,Automatic,111898,3,2,202,45085.1
+498,Honda,,4.9,Petrol,Manual,25344,2,4,,58700.8
+1981,Ford,16,4.1,Petrol,Manual,11869,2,3,284,60961.55
+882,BMW,2023,4,Diesel,Automatic,163988,2,3,,49379.6
+757,Hyundai,,,Diesel,Manual,59165,3,3,235,37167.75
+620,BMW,2012,4.2,Petrol,Manual,999999,3,4,160,44007.75
+1107,BMW,,2.4,Electric,Manual,,3,3,,-10000
+1936,Toyota,,4.2,electric,Automatic,193874,3,2,83,32255.3
+810,Toyota,2020,4.3,Electric,Manual,131733,,1,,61221.35
+1038,Honda,2012,2.3,Petrol,Manual,170413,3,3,329,41822.35
+73,Honda,,4.5,Electric,Manual,165974,,2,,45407.3
+1284,Tesla,,3.3,Petrol,Manual,33834,4,4,356,56084.3
+1272,Toyota,,,Electric,Manual,7978,4,,,47625.1
+1335,Honda,16,4.3,Diesel,Automatic,182218,3,4,367,53830.1
+1459,BMW,,,Diesel,Manual,148635,,3,221,34788.25
+482,BMW,2023,1.3,Diesel,Manual,,3,4,273,48707
+1069,Toyota,8,2.1,Petrol,Automatic,103723,4,,,35945.85
+507,Tesla,2021,4.8,Petrol,Manual,185891,3,3,319,62770.45
+1238,Honda,2019,,Petrol,Automatic,134669,4,2,362,48730.55
+1862,Tesla,5,2500 cc,Electric,Manual,151930,,,344,-10000
+1990,Tesla,2012,4.3,Hybrid,Manual,198065,2,,331,52950.75
+1477,Hyundai,2020,4,Electric,Automatic,,3,3,,58699.35
+1867,Toyota,2006,3.6,Electric,Manual,,4,1,249,44351.15
+1456,BMW,2018,,Electric,Manual,78143,2,1,230,53473.85
+312,Hyundai,2016,3.2,PETROL,Automatic,37535,,4,,46605.25
+963,Toyota,2009,,Petrol,Automatic,114920,3,2,,44518
+406,Ford,2020,4100 cc,Petrol,Manual,94520,3,4,242,54962
+1331,BMW,,1.9,Petrol,Manual,72445,2,,343,50479.75
+1650,BMW,2010,1.8,Diesel,Automatic,,4,,325,41597.15
+310,Tesla,2021,4.2,petrol,Manual,,4,4,130,51904.95
+227,Honda,2020,1.9,Petrol,Manual,,2,4,,56892.55
+1858,BMW,2008,2.4,Petrol,Automatic,,2,1,,43693.7
+711,Ford,2019,2000 cc,Diesel,Manual,,,4,206,48387.05
+1944,Toyota,2021,,Diesel,Automatic,,4,3,382,53738.95
+1384,Tesla,15,3.6,Petrol,Automatic,13381,,1,371,61481.95
+1786,Hyundai,,2200 cc,Electric,Automatic,146916,,,,34873.2
+149,Ford,2014,,Hybrid,Manual,92793,3,4,311,40110.35
+1555,Ford,,,Electric,Manual,140486,3,,5000,35481.7
+1957,Honda,2023,1.9,electric,Manual,99024,2,4,286,48859.8
+926,Tesla,2006,2.2,Petrol,Manual,111359,,4,137,31858.05
+943,Honda,2008,4300 cc,Electric,Manual,103557,3,1,186,44507.15
+837,BMW,2022,,hybrid,Automatic,59304,3,3,323,61175.8
+576,Toyota,2017,2.6,Hybrid,Automatic,11083,2,3,5000,53302.85
+558,Honda,5,3.3,Petrol,Automatic,45409,3,1,270,45886.55
+1236,Toyota,2005,2.6,DIESEL,Automatic,47679,4,2,,33584.05
+1361,BMW,2023,1.7,petrol,Automatic,112408,4,2,,0
+1348,Toyota,,,Petrol,Manual,190964,2,4,345,50432.8
+1162,Hyundai,2013,1.7,Diesel,Manual,33024,2,,87,35377.8
+1443,Honda,2009,3.3,Petrol,Automatic,,4,1,151,41580.15
+287,BMW,2013,1.3,Electric,Manual,92238,4,2,87,28361.1
+1605,Tesla,2022,,Hybrid,Automatic,116860,2,4,322,43997
+1058,Toyota,2012,,Diesel,Manual,19123,2,2,,40797.85
+599,BMW,2010,2.1,Diesel,Automatic,,2,1,245,39703.65
+933,Toyota,2015,4600 cc,hybrid,Automatic,,4,4,,52417.9
+1462,Honda,2012,4.6,Petrol,Automatic,169762,,2,348,52885.9
+1638,Toyota,2010,,Electric,Automatic,123066,,,164,39074.7
+1588,Ford,2008,4,Petrol,Automatic,77010,3,4,309,50334.5
+1041,BMW,2020,1800 cc,ELECTRIC,Manual,,3,1,93,38409.7
+1231,Toyota,2021,2.3,HYBRID,Automatic,147954,4,1,,42277.3
+807,Toyota,2007,3.3,Hybrid,Automatic,182779,,,95,30467.05
+905,Honda,2023,4.9,Petrol,Automatic,134858,3,1,133,59732.1
+1680,Hyundai,2012,3.2,Diesel,Automatic,146129,,4,101,35365.55
+1205,Hyundai,16,1.9,diesel,Automatic,,,1,,50811.75
+768,Tesla,2009,4300 cc,Hybrid,Manual,87912,3,4,341,51361.4
+610,Tesla,2021,4.2,Diesel,Manual,197990,4,,269,51515.5
+1993,Tesla,2007,2.9,Electric,Manual,7274,3,1,,51050.3
+1565,Ford,,,Diesel,Automatic,,4,3,,-10000
+1423,Tesla,2020,3.2,Petrol,Manual,163239,3,4,115,41287.05
+1011,Toyota,2010,1.9,Electric,Manual,49518,4,1,392,52457.1
+494,Ford,,5,Hybrid,Manual,83467,2,4,125,-10000
+1321,Honda,,4.3,Petrol,Automatic,91576,3,,135,41275.2
+278,Honda,2008,2.6,Hybrid,Automatic,85857,2,1,,45406.15
+1847,Ford,2019,1.8,Petrol,Automatic,63031,2,2,117,39292.45
+359,BMW,2021,,diesel,Automatic,,3,3,82,45999.3
+1111,Ford,,3.9,Hybrid,Manual,,2,1,221,41972.65
+237,Hyundai,2022,,Petrol,Manual,,,,71,-10000
+552,Honda,,,DIESEL,Automatic,86371,2,3,,54516.45
+1868,Ford,2014,3.4,Hybrid,Automatic,,2,4,220,51614.25
+1813,Ford,,2.2,electric,Manual,47875,3,2,,55329.25
+209,Tesla,,1,Hybrid,Automatic,140549,4,3,344,38048.55
+1387,BMW,2015,,Electric,Automatic,67999,2,2,249,55196.05
+1561,BMW,8,4.4,Diesel,Automatic,999999,4,4,,49795.45
+59,Ford,2009,4.9,Petrol,Manual,100044,4,3,,45173.8
+632,BMW,2012,2,Diesel,Automatic,12338,4,2,331,47239.1
+1962,BMW,2005,2.9,Diesel,Manual,40050,2,2,134,37118.5
+1860,Honda,2007,3.4,Hybrid,Automatic,,4,3,5000,42951.35
+1817,BMW,2022,1.6,Diesel,Manual,,2,1,,54183.45
+364,Toyota,,,Electric,Automatic,84415,4,1,201,37889.25
+506,Honda,2012,4400 cc,Diesel,Automatic,116095,2,2,156,45364.25
+1166,Hyundai,2018,4.5,Petrol,Manual,,4,2,267,60738.1
+1122,Toyota,12,2.1,Diesel,Automatic,107537,3,,367,43230.15
+1630,BMW,,4,Hybrid,Automatic,27462,2,3,225,46466.9
+1217,BMW,2014,,hybrid,Manual,,,4,214,52181
+1152,Ford,14,3100 cc,DIESEL,Automatic,98608,4,,230,48564.6
+1125,Toyota,2022,3.5,Electric,Automatic,119915,2,3,212,49731.25
+1595,Ford,5,2.5,Diesel,Manual,,4,1,164,35728.9
+119,Toyota,2021,1.3,Electric,Automatic,44963,,3,238,45882.85
+1250,BMW,6,2.4,Petrol,Manual,57870,3,1,182,35605.5
+1994,Ford,2022,4.4,Electric,Manual,89390,4,4,179,53926.5
+523,BMW,2019,4200 cc,Diesel,Automatic,105326,3,4,5000,59022.7
+514,BMW,,2.1,Petrol,Automatic,101188,3,4,124,32855.6
+82,Tesla,7,2.8,Hybrid,Manual,37161,2,1,,42436.95
+916,Honda,2013,5,Petrol,Manual,20588,2,1,392,69174.6
+1019,Ford,2011,1.6,Petrol,Manual,178108,2,,100,29023.6
+381,Tesla,,3.7,Electric,Automatic,76667,,4,280,48318.65
+1030,Honda,2010,3.6,Diesel,Manual,149507,,4,335,-10000
+1689,BMW,2011,,Petrol,Manual,61792,4,4,343,50867.4
+85,Tesla,2014,4.4,Hybrid,Manual,68190,3,1,309,60686.5
+1678,Tesla,,,petrol,Manual,,3,,204,37355.65
+330,Tesla,,3.4,Hybrid,Manual,122517,4,1,,52386.15
+7,BMW,16,2.3,Petrol,Manual,7810,2,,267,52140.5
+746,Ford,,,DIESEL,Manual,,2,3,261,40519.8
+1554,BMW,2015,,diesel,Manual,109060,3,4,357,55962
+915,Tesla,2012,,Hybrid,Automatic,5694,3,1,317,50214.3
+874,Ford,2023,4.8,Petrol,Automatic,74519,2,2,332,0
+452,Toyota,18,2100 cc,Electric,Automatic,191256,3,4,,35705.2
+491,Tesla,2019,,Petrol,Manual,36533,3,,147,56320.35
+1481,Honda,2017,3.3,Electric,Manual,156967,4,,204,49682.65
+288,BMW,2013,3.6,Electric,Manual,199227,4,1,312,51347.65
+949,BMW,15,,Hybrid,Manual,135632,3,,185,44960.4
+1986,BMW,2016,1.3,Petrol,Manual,193088,4,4,305,34422.6
+1369,Tesla,9,4.4,Electric,Automatic,14884,3,,,59839.8
+1147,Hyundai,2012,1100 cc,Diesel,Manual,54632,4,4,285,37812.4
+706,Hyundai,2023,5,Hybrid,Automatic,67576,,4,368,67918.2
+1727,BMW,,1.5,hybrid,Manual,84993,2,1,218,41386.35
+1702,BMW,,2.7,Electric,Manual,173217,4,2,,36990.15
+1629,Hyundai,,3600 cc,Hybrid,Automatic,144032,2,,91,37906.4
+1600,Tesla,6,4.8,Hybrid,Manual,92945,3,1,267,-10000
+1539,Hyundai,,3600 cc,Hybrid,Automatic,,2,3,,63761.85
+1406,BMW,21,,hybrid,Automatic,22529,2,4,234,50875.55
+1651,Honda,2011,3.9,Electric,Automatic,153890,3,1,,45953.5
+328,Tesla,,4600 cc,Diesel,Manual,89853,3,1,332,61877.35
+443,Tesla,11,3700 cc,Diesel,Manual,152702,2,2,315,46461.9
+775,Toyota,2017,4.3,Diesel,Automatic,194123,4,,198,47298.85
+1088,Honda,,1.1,Hybrid,Manual,,4,4,268,31959.9
+1221,Hyundai,2013,,Hybrid,Manual,24515,4,4,256,44090.25
+1636,Hyundai,,3.8,diesel,Automatic,,,,313,47969.2
+178,Toyota,2017,2.4,electric,Manual,,3,4,127,34143.3
+1323,Toyota,2021,1.5,Electric,Manual,,2,2,315,48990.6
+705,Hyundai,,,Petrol,Automatic,163660,,4,5000,54963
+87,Toyota,,3.7,Hybrid,Automatic,18275,3,4,207,51880.25
+1884,Ford,2023,3.4,Petrol,Manual,78601,3,3,304,62499.95
+1948,Hyundai,2017,2.4,Hybrid,Manual,163279,4,,172,41607.05
+458,Honda,,2.8,Diesel,Automatic,999999,,1,77,42376.35
+1829,Toyota,2013,2.7,Petrol,Automatic,,3,4,311,50944.65
+55,Honda,18,3.5,Diesel,Manual,149735,4,4,,42775.25
+1502,Honda,2018,,Petrol,Manual,999999,2,,93,37060.5
+644,Tesla,2019,,Hybrid,Manual,188744,3,4,259,0
+678,BMW,2005,,Diesel,Automatic,9001,2,3,241,-10000
+222,Hyundai,2006,3.1,Hybrid,Automatic,10192,4,3,177,43582.4
+114,Hyundai,2007,,Petrol,Automatic,56977,,1,5000,33300.15
+983,Toyota,2006,,Diesel,Automatic,55624,4,1,302,41038.8
+1229,BMW,2012,,Hybrid,Automatic,84720,3,1,350,59684
+1000,Hyundai,2007,3.7,Hybrid,Manual,,3,3,,51833.2
+175,BMW,2020,2,Petrol,Manual,60654,2,2,,42248.3
+782,Tesla,,1.9,Petrol,Manual,195884,,3,379,39525.8
+590,Toyota,2023,2.5,Diesel,Automatic,,4,1,160,53652.75
+1560,Hyundai,2021,1.6,Petrol,Manual,140009,3,,5000,45341.55
+19,Honda,2005,3600 cc,Electric,Automatic,94792,4,1,,44801.4
+424,Tesla,2010,4,Diesel,Manual,197328,4,2,122,35758.6
+1344,Hyundai,,2.7,Hybrid,Manual,108565,3,4,92,37653.75
+286,Toyota,,4900 cc,Hybrid,Manual,60006,3,3,,64192.7
+1584,Honda,2017,,Electric,Automatic,99415,2,2,261,52288.25
+429,Tesla,2014,3400 cc,Diesel,Automatic,92483,3,2,346,53069.85
+1510,Hyundai,2016,,Petrol,Automatic,103315,4,2,344,49946.25
+1319,Toyota,,,Hybrid,Automatic,169486,3,4,244,43917.7
+670,Hyundai,,4.2,Diesel,Manual,128351,4,2,147,50180.45
+32,Honda,2008,1.7,Diesel,Automatic,98823,2,4,395,42929.85
+941,Ford,2015,1.9,Electric,Manual,,3,4,164,38950
+723,Hyundai,,4.9,Petrol,Automatic,28039,4,,118,52648.05
+995,Hyundai,2007,1.6,Hybrid,Automatic,,,,,28804.5
+215,Toyota,2014,1.1,PETROL,Automatic,999999,4,1,367,43030.15
+814,Hyundai,2010,4.2,Petrol,Automatic,105931,3,4,5000,50321.45
+327,Tesla,2007,4,Petrol,Automatic,53002,2,4,174,46102.9
+561,Ford,12,4400 cc,Hybrid,Automatic,5840,2,2,,47426
+1113,Hyundai,2008,3.1,Petrol,Automatic,43562,3,3,,50279.9
+701,Tesla,2018,4.9,Hybrid,Manual,,,,219,57537.25
+1579,Honda,2007,1.5,Petrol,Manual,193489,,2,224,29125.55
+1190,BMW,,2.8,Hybrid,Manual,63481,2,3,162,47561.95
+342,Ford,2011,1.9,Hybrid,Manual,121378,4,4,79,28805.1
+630,Honda,2022,2200 cc,Petrol,Manual,48284,4,4,151,47885.8
+148,Hyundai,2015,4700 cc,Hybrid,Automatic,52734,2,3,,63508.3
+1310,Toyota,2008,2.6,Diesel,Manual,29399,2,4,265,40926.05
+361,Toyota,2009,3.8,Hybrid,Automatic,137669,2,4,220,41645.55
+84,Tesla,,2.6,Petrol,Manual,7402,2,,229,49320.9
+49,Toyota,2007,1.3,Hybrid,Automatic,,4,,89,18911.55
+469,Tesla,,,Hybrid,Automatic,,,1,75,41122.55
+156,Hyundai,,1.2,diesel,Manual,34545,4,3,83,39894.75
+773,Toyota,2015,2.3,electric,Automatic,,3,2,281,48693.6
+1240,BMW,2021,3.3,Petrol,Automatic,5799,4,,351,61806.05
+1201,Ford,2019,1.2,Electric,Manual,59672,4,2,385,50651.4
+1403,Hyundai,2012,1000 cc,ELECTRIC,Automatic,76325,4,2,252,35909.75
+1203,Ford,2021,,PETROL,Manual,,,2,383,62288.95
+1631,Ford,2007,4.2,Electric,Automatic,22821,4,4,187,44846.95
+501,Toyota,20,1.2,Electric,Manual,,4,3,327,49521.95
+1765,Ford,,4.3,ELECTRIC,Manual,75382,3,2,370,66155.9
+180,Toyota,2015,4.3,petrol,Automatic,999999,2,4,277,56738.8
+1048,Honda,2013,4300 cc,Hybrid,Automatic,,3,,255,54605.15
+1756,BMW,2022,3.2,Diesel,Automatic,78527,3,4,281,52789.65
+951,BMW,2020,1.2,Hybrid,Automatic,,4,2,322,49288.2
+1317,Honda,2017,4.8,ELECTRIC,Automatic,104854,2,4,379,61857.3
+1620,Toyota,2014,3.6,Hybrid,Manual,193213,3,1,84,39398.35
+529,Toyota,22,,hybrid,Manual,22682,2,3,344,56442.9
+347,BMW,9,1.3,PETROL,Manual,27694,4,4,215,36245.3
+1388,Toyota,2023,2200 cc,Electric,Manual,54907,,3,333,57630.65
+1961,Toyota,2018,2700 cc,Petrol,Automatic,24346,2,2,162,47952.7
+1051,Hyundai,2018,5,PETROL,Manual,109180,4,4,277,61629
+1973,Honda,2009,2000 cc,Diesel,Automatic,136663,,1,313,41419.85
+1442,Tesla,2019,2.7,Hybrid,Manual,193328,,1,249,46163.6
+602,Ford,2021,3.3,Electric,Manual,6986,3,1,,62639.7
+1282,Toyota,2006,3.2,Hybrid,Automatic,127778,,1,250,41589.1
+244,Toyota,2019,3.4,Diesel,Manual,166769,2,,246,50663.55
+1337,Tesla,,,ELECTRIC,Automatic,118521,2,3,373,47752.95
+1068,Ford,2008,2.7,electric,Manual,83784,4,1,196,42191.8
+1476,BMW,2014,1800 cc,Diesel,Manual,189811,,4,255,33794.45
+313,Toyota,2006,1.3,Electric,Automatic,51300,,1,365,40288
+436,Ford,,,Diesel,Automatic,110649,,1,334,67052.55
+1899,Toyota,2018,1.8,Electric,Manual,12887,,4,100,42125.65
+1329,Toyota,,4.6,Petrol,Automatic,121062,4,1,149,49289.9
+309,Honda,,,HYBRID,Manual,136436,,2,,44784.2
+431,Ford,2019,4.7,Hybrid,Automatic,124217,4,4,287,59494.15
+661,Ford,2023,2.8,Petrol,Automatic,148008,2,3,184,45422.6
+371,Hyundai,,3.8,Diesel,Manual,197896,3,3,,36539.2
+567,Hyundai,,2.5,PETROL,Manual,134789,,,124,38790.55
+980,Ford,,2.3,Diesel,Automatic,107826,3,4,181,45274.7
+182,Toyota,2006,2200 cc,HYBRID,Manual,12436,,4,79,28828.2
+1363,Honda,2015,2.5,Diesel,Manual,104767,4,,,41976.65
+622,Ford,2017,4,Electric,Automatic,42251,4,4,,60952.45
+819,Toyota,2015,,Hybrid,Automatic,73666,3,4,232,47770.7
+1193,Hyundai,2022,1800 cc,PETROL,Automatic,153645,4,1,292,0
+953,Hyundai,2017,,Electric,Automatic,,2,,385,54542.45
+1422,Honda,14,,Electric,Automatic,44322,,,,61320.9
+1841,BMW,2011,1400 cc,Diesel,Automatic,19026,,2,202,37714.7
+923,Honda,,1700 cc,Petrol,Manual,72507,4,,170,38504.65
+1074,BMW,2013,3.5,Diesel,Manual,161926,4,4,174,42759.7
+297,Tesla,2022,2400 cc,Petrol,Manual,101099,2,3,252,47297.05
+967,Tesla,,4.6,HYBRID,Automatic,128862,3,1,125,56603.9
+462,Ford,2018,1.1,Electric,Manual,,4,,132,34003.65
+1303,Ford,2014,4800 cc,Hybrid,Automatic,106334,,3,237,53066.3
+1177,Ford,2012,3.5,Petrol,Automatic,176252,3,1,307,49414.4
+378,Tesla,2012,,Petrol,Automatic,,3,1,132,33548.1
+799,BMW,,,Hybrid,Manual,,2,,201,40777.45
+1103,Hyundai,2019,3,Electric,Manual,128182,4,3,138,43316.9
+106,Ford,,1.8,Electric,Automatic,124502,4,2,186,33986.9
+127,Tesla,,3.5,Hybrid,Automatic,6789,4,2,,57585.55
+1996,Hyundai,2023,,Diesel,Manual,,2,,310,61734.35
+839,Toyota,,3.2,Diesel,Automatic,74835,4,1,356,49841.25
+356,Tesla,,,Diesel,Automatic,,4,1,323,56208.75
+1617,Toyota,,3.7,Hybrid,Automatic,76240,2,1,300,53757
+683,Tesla,,3.1,PETROL,Manual,,,4,360,49121.85
+813,BMW,2017,2.5,Hybrid,Automatic,,,4,223,43554.35
+1681,Toyota,2013,4.9,HYBRID,Automatic,47915,,,108,52588.25
+210,Honda,,3.9,Petrol,Automatic,67222,2,4,140,-10000
+1493,BMW,,3.1,Hybrid,Manual,28365,3,,206,47104.75
+141,Honda,2012,,Electric,Automatic,96270,2,,,44898.5
+1975,Tesla,2010,4.4,Diesel,Manual,,2,3,317,57250
+1340,Ford,2023,4.3,Electric,Automatic,7670,2,3,323,0
+1798,Toyota,,1.3,Electric,Automatic,29561,,1,,-10000
+1575,Tesla,,,Diesel,Manual,197608,2,2,,59505.6
+1182,Ford,2005,4,Electric,Automatic,72850,2,,,39050.5
+1394,Toyota,,2000 cc,Petrol,Manual,115724,3,4,228,48996.8
+1816,Hyundai,,3200 cc,Electric,Automatic,69377,3,3,182,41207.15
+712,Hyundai,2008,2400 cc,Diesel,Automatic,38697,4,1,204,39389.15
+1794,BMW,2016,4.6,Petrol,Automatic,88029,2,,107,52879.55
+893,BMW,,,Electric,Manual,172403,2,3,,55855.85
+860,Toyota,10,3.6,Diesel,Manual,,2,,255,47382.7
+11,Ford,,4100 cc,Petrol,Automatic,198435,,,318,56053.25
+1695,Toyota,,,Hybrid,Manual,101950,,1,,57784.5
+1428,BMW,2019,2400 cc,Petrol,Automatic,77894,,1,,49533.3
+283,Hyundai,,4.5,Diesel,Manual,63706,2,4,266,56434.7
+811,Tesla,2020,2.9,HYBRID,Manual,163729,,4,367,50448.55
+1342,Hyundai,,,Hybrid,Automatic,49512,4,3,245,46391.4
+292,Toyota,2012,2700 cc,Electric,Manual,133022,,4,,37685.9
+755,Ford,,2200 cc,Diesel,Manual,43546,3,4,275,52581.7
+627,Honda,2019,2.9,Hybrid,Manual,,2,3,308,58188.9
+944,Hyundai,2010,4.9,ELECTRIC,Manual,140174,4,2,380,57246.3
+862,Tesla,2010,2600 cc,Petrol,Automatic,99702,2,2,300,45601.9
+130,Toyota,2015,3.1,Hybrid,Automatic,173678,,4,85,32626.1
+1176,Ford,2016,1.5,Diesel,Automatic,136637,,4,304,40295.15
+324,Ford,2018,1700 cc,Hybrid,Automatic,90001,4,3,334,49120.95
+1091,BMW,,1.1,Electric,Automatic,104596,3,1,280,-10000
+844,BMW,16,3.5,Electric,Manual,20185,,3,219,54582.75
+964,Toyota,7,,Petrol,Manual,133156,2,3,,26378.2
+1865,BMW,2012,1900 cc,Diesel,Manual,,2,4,,29742.4
+866,Hyundai,2009,,Electric,Automatic,148181,2,1,79,25540.95
+922,Toyota,2022,4.8,Diesel,Manual,45136,3,3,108,59566.2
+696,Toyota,,,Hybrid,Manual,,3,2,223,52604.1
+216,BMW,2006,1.7,Diesel,Manual,147245,2,,249,28639.75
+1781,Toyota,2009,2.3,Electric,Automatic,192223,,4,152,27919.85
+1262,Toyota,2006,,Hybrid,Automatic,155405,3,4,214,37024.75
+159,Tesla,2018,1.4,Diesel,Automatic,174771,2,,261,39513.45
+1059,Tesla,2021,4.9,diesel,Manual,,2,4,78,55087.1
+989,Tesla,2020,2.6,Electric,Manual,43034,3,3,389,60895.3
+842,Tesla,23,2.7,Electric,Automatic,61911,4,4,164,49608.45
+635,BMW,16,2900 cc,Petrol,Manual,999999,3,2,202,44804.15
+517,Hyundai,2018,1.6,DIESEL,Manual,,,1,174,42227.45
+1429,Honda,,4100 cc,Hybrid,Manual,189156,2,2,171,40078.2
+1748,Hyundai,2007,,Petrol,Automatic,96501,3,,205,31771.95
+598,Hyundai,2014,,Electric,Automatic,,3,2,342,57599.6
+196,BMW,2005,3.7,Petrol,Automatic,192167,2,,393,45760.65
+1784,Ford,2009,1.2,Diesel,Manual,,3,4,125,27778.4
+870,Toyota,,,Electric,Automatic,122919,4,3,147,38676.05
+411,BMW,2008,,HYBRID,Manual,101324,4,,,30034.8
+97,Ford,,2700 cc,Petrol,Manual,91590,4,4,202,48477.5
+1001,Tesla,2012,1.2,PETROL,Automatic,162779,2,3,320,0
+1506,Ford,2008,3200 cc,Hybrid,Automatic,44767,4,,194,39301.65
+157,BMW,2016,,Hybrid,Automatic,101636,2,2,301,49521.2
+420,Hyundai,,4.5,Hybrid,Automatic,56248,3,2,,63017.6
+1803,Honda,2011,4.4,Diesel,Manual,67781,2,2,151,47439.95
+478,Hyundai,2022,2.4,Electric,Manual,72381,2,3,221,50761.95
+1856,Hyundai,18,2.3,diesel,Automatic,34960,3,4,283,48371
+669,BMW,2011,,electric,Manual,,2,4,146,28267.05
+1418,Tesla,2022,1.9,DIESEL,Manual,170301,2,1,,41832.95
+1872,Ford,,1.8,Hybrid,Manual,22939,2,3,203,46805.05
+1300,Honda,2022,,Electric,Manual,79034,2,4,,64624.3
+448,Ford,,3,Electric,Automatic,16351,2,2,173,43754.45
+554,Honda,2013,1.2,Electric,Automatic,105970,4,2,313,42370.5
+179,Tesla,2013,2400 cc,petrol,Automatic,150720,2,1,87,35358
+391,Toyota,2012,3.3,Petrol,Manual,85720,,3,,49672
+579,BMW,2005,4,diesel,Automatic,97416,2,3,247,46869.2
+1478,BMW,2010,1.1,Petrol,Manual,28241,4,3,241,38830.95
+1707,BMW,2013,,Diesel,Manual,,4,,,37659.2
+1288,Tesla,2021,,Diesel,Manual,179626,4,1,80,32998.7
+1645,Hyundai,2014,4.4,Diesel,Manual,134466,4,3,343,55852.7
+1024,Toyota,,1.3,Hybrid,Automatic,78545,2,1,301,49406.75
+821,Ford,2015,1900 cc,Petrol,Automatic,118135,,1,337,45017.25
+1825,Tesla,2005,1.6,Electric,Automatic,36357,2,2,353,43580.15
+985,BMW,2023,1.2,Hybrid,Manual,,2,4,376,49694.95
+1339,BMW,2008,3.2,Diesel,Automatic,,,4,207,44900
+665,Ford,2009,1.4,Electric,Manual,41943,2,2,105,33344.85
+143,Ford,2009,2,Hybrid,Manual,143761,2,,,36706.95
+1517,BMW,,2.7,Hybrid,Automatic,135546,2,2,218,42736.7
+1430,Ford,2023,,Electric,Manual,68138,4,2,,65675.1
+865,Toyota,,,electric,Automatic,119310,2,1,366,59447.5
+422,Honda,2008,,Hybrid,Manual,173369,4,3,311,39977.55
+637,Ford,,1.6,Electric,Manual,,4,2,,31527.35
+1407,Tesla,,3,Diesel,Automatic,58546,2,2,372,62939.7
+800,Hyundai,,1200 cc,Diesel,Manual,111311,4,4,304,38154.45
+1404,Honda,2017,,Hybrid,Manual,33930,4,2,,51072.5
+616,BMW,2022,2,Petrol,Manual,54752,3,3,354,57420.4
+295,Toyota,2009,2.3,Hybrid,Manual,48013,,,247,-10000
+924,Toyota,,3.5,Hybrid,Automatic,52361,3,,313,-10000
+1269,Honda,2019,,Petrol,Manual,6115,,4,166,44200.25
+1903,Tesla,2011,3200 cc,Petrol,Manual,,,4,312,43998.95
+89,Hyundai,2005,1.4,Petrol,Automatic,19915,3,1,316,42980.25
+42,BMW,,1.8,Electric,Automatic,108915,4,,,39792.25
+1802,Tesla,2005,1700 cc,Hybrid,Automatic,24340,3,1,209,33830
+1934,Ford,2011,4.4,Petrol,Manual,108100,,,332,52288
+132,Hyundai,2016,2.5,Petrol,Manual,,2,2,308,50780.95
+1002,Hyundai,2019,1100 cc,Hybrid,Manual,,4,4,348,43153.8
+1158,Honda,2013,2,diesel,Manual,71333,,3,207,38004.35
+1095,Hyundai,2005,1.7,Electric,Manual,30104,2,2,360,41288.8
+1855,Toyota,2011,2.3,Electric,Automatic,159529,4,,154,33089.55
+1345,Tesla,2006,4.8,HYBRID,Manual,,3,1,387,55442.85
+1499,BMW,8,,Electric,Manual,53888,,1,73,28244.6
+165,Toyota,18,1.6,Hybrid,Automatic,,4,1,344,47706.6
+725,Tesla,,3,electric,Manual,128168,4,4,260,44304.6
+291,Tesla,2014,,Hybrid,Automatic,35177,2,3,144,52494.15
+1209,Honda,2011,3,Diesel,Automatic,128777,4,,278,44711.15
+1589,Hyundai,2006,1.9,Electric,Manual,137915,2,1,285,38276.25
+1897,Ford,2020,,Petrol,Manual,176813,,,,0
+1642,Ford,2021,1200 cc,Electric,Automatic,45644,,4,131,41225.8
+1362,Honda,,1.8,Electric,Automatic,5496,2,3,344,46507.2
+779,Hyundai,2023,2900 cc,electric,Manual,192107,2,1,99,46071.65
+840,Hyundai,,3.9,Petrol,Automatic,117424,3,1,135,39854.8
+349,BMW,2008,2.5,Diesel,Automatic,140374,4,2,176,36021.3
+1945,Hyundai,2016,3.7,Petrol,Automatic,197879,2,1,264,51909.05
+572,Toyota,2016,,Diesel,Automatic,140383,3,,,46029.85
+918,Tesla,2019,,Diesel,Automatic,197214,4,3,354,54584.3
+977,Toyota,6,4.7,ELECTRIC,Manual,103662,4,2,254,50078.9
+1914,Honda,2014,3.4,Petrol,Manual,133279,4,4,,39473.05
+1469,Ford,,2.4,Diesel,Manual,51069,2,2,136,49092.55
+1592,Hyundai,13,1.8,Petrol,Automatic,91269,4,4,399,45158.55
+1318,Ford,,1100 cc,Diesel,Automatic,195208,3,4,196,33229.6
+1845,Tesla,2008,,Diesel,Manual,94180,4,,125,0
+137,Honda,2014,2500 cc,DIESEL,Automatic,175923,2,1,397,49889.85
+459,Hyundai,2005,3700 cc,ELECTRIC,Manual,117713,3,2,138,37628.35
+376,Toyota,2007,1.1,Electric,Automatic,116573,,3,216,30732.35
+1343,Tesla,2017,,Diesel,Automatic,193883,2,3,283,50048.85
+334,BMW,2021,3.5,hybrid,Automatic,,2,,364,56379.75
+1160,Tesla,2023,2.3,Electric,Manual,157418,4,3,233,44623.1
+1761,Honda,,2.4,Diesel,Automatic,,2,3,332,42303.2
+1458,Toyota,2008,,Petrol,Manual,,3,3,381,42285.85
+817,Tesla,2017,1.3,Petrol,Manual,32050,4,4,211,39589.5
+1115,Toyota,2017,4.6,Diesel,Automatic,195930,,1,397,60470.5
+1006,Tesla,2005,3.6,Petrol,Manual,29154,3,4,263,43909.3
+1857,BMW,2018,,Diesel,Manual,92695,3,2,184,47915.25
+1955,Tesla,2022,4,petrol,Manual,83506,3,1,73,53190.7
+1851,BMW,2013,4.5,Electric,Manual,97254,4,,287,57436.3
+911,Hyundai,2012,4200 cc,Electric,Automatic,,2,1,387,61506.55
+1930,Toyota,2011,4,Petrol,Manual,21116,4,4,86,41175.2
+1126,Honda,2021,3.4,Hybrid,Manual,122419,3,,395,61660.05
+329,Tesla,22,4000 cc,Petrol,Manual,,,2,,58031.3
+1248,BMW,10,5,Hybrid,Manual,157839,3,4,369,57252.05
+319,Hyundai,7,3.1,HYBRID,Manual,,4,,138,34528.25
+1690,BMW,2014,1.6,Electric,Manual,163814,2,1,392,44514.3
+1359,Hyundai,2009,2.8,Hybrid,Manual,9008,4,4,310,49898.6
+1733,Ford,2017,1400 cc,Diesel,Manual,55385,3,3,331,49907.75
+168,Ford,2013,3700 cc,Electric,Manual,32632,,4,381,59961.4
+13,Tesla,2013,2.7,Petrol,Automatic,92858,4,4,111,34220.1
+1927,Toyota,2006,,Diesel,Automatic,196037,,1,393,-10000
+172,Ford,2013,1400 cc,Electric,Manual,63182,4,4,271,-10000
+650,BMW,2018,3.5,Hybrid,Manual,130261,3,3,314,53368.95
+1062,Hyundai,2018,,Hybrid,Automatic,36153,2,4,,0
+261,Toyota,2014,3.8,diesel,Automatic,69610,,3,289,54177.5
+1367,Hyundai,2015,2.9,Petrol,Manual,124753,,2,80,40167.35
+1549,Honda,2009,3.7,Hybrid,Automatic,148190,,3,159,38127.5
+902,Hyundai,2011,1200 cc,Electric,Manual,74165,2,2,315,39232.75
+673,BMW,2019,1.5,Hybrid,Automatic,58836,3,3,108,0
+259,Ford,12,3200 cc,Petrol,Manual,132769,2,1,76,38078.55
+845,BMW,2013,,Electric,Manual,999999,4,2,92,45612.8
+868,Ford,2020,1.7,Diesel,Automatic,39622,3,2,,51228.9
+1800,Tesla,2006,,Petrol,Manual,,3,3,136,29836.85
+139,BMW,2022,,hybrid,Automatic,63643,2,,191,56077.85
+894,BMW,2006,4.7,Petrol,Automatic,25968,,3,193,0
+1838,Tesla,2017,4.8,Hybrid,Manual,196791,3,2,341,57964.45
+550,BMW,2021,1.3,Diesel,Automatic,79877,4,3,252,44394.15
+320,Ford,,,Diesel,Manual,83097,3,1,395,47361.15
+1527,BMW,,3.4,Electric,Automatic,51648,2,1,117,41489.6
+1806,Honda,2007,4.1,diesel,Automatic,174668,,4,200,38951.6
+1178,Honda,2012,1.5,Petrol,Automatic,23402,,3,285,45894.9
+559,BMW,,3.7,Hybrid,Manual,,2,,,56709.3
+140,Toyota,5,4.1,Petrol,Automatic,157606,2,3,310,47665.7
+1735,BMW,,,petrol,Automatic,999999,3,3,,62853.75
+532,BMW,,1.8,hybrid,Automatic,,4,3,311,42608.4
+225,BMW,9,1.2,Hybrid,Manual,33343,2,2,211,34294.85
+724,Tesla,2021,,Petrol,Manual,71720,,2,205,49058
+787,Toyota,2021,,electric,Manual,58251,2,3,,56728.45
+1718,Toyota,2006,4700 cc,Hybrid,Automatic,14308,2,2,109,49360.6
+1008,Tesla,7,4.5,Diesel,Automatic,22165,,,316,56199.75
+410,Ford,2018,,Diesel,Automatic,76947,4,4,399,50180.65
+326,BMW,6,,Electric,Manual,12928,3,3,5000,58283.6
+1766,Honda,2006,2.3,Petrol,Manual,21651,3,,399,47160.45
+300,BMW,2011,2.5,Hybrid,Automatic,127640,4,3,316,46281
+1263,Toyota,,,Diesel,Automatic,140333,4,,225,47358.35
+1946,Tesla,2020,,Electric,Manual,28086,4,,134,49411.7
+26,Hyundai,2022,2.1,Electric,Automatic,151731,4,3,261,43698.45
+1859,Toyota,2019,1600 cc,electric,Automatic,143982,4,2,362,50275.9
+715,BMW,2009,1.7,Hybrid,Manual,100428,4,,71,-10000
+1010,Tesla,2019,2.2,Electric,Manual,123211,,2,179,44759.45
+194,Hyundai,2017,1.8,Diesel,Automatic,181637,,,88,32053.15
+441,Hyundai,2007,1.2,petrol,Automatic,,2,3,,37981.4
+574,Honda,,2.4,Diesel,Manual,46616,,1,116,37772.2
+947,BMW,2013,4500 cc,Diesel,Manual,11212,,3,,54068.4
+998,Toyota,2006,2400 cc,Diesel,Manual,91105,,,,35212.75
+504,Hyundai,2008,4.9,Diesel,Manual,106013,4,2,381,56074.35
+606,BMW,6,2500 cc,Hybrid,Automatic,7176,2,,375,48469.2
+1717,Hyundai,,,Electric,Automatic,92122,,4,398,40185.9
+1164,Hyundai,2017,2.8,Hybrid,Automatic,10947,2,1,316,59281.65
+1787,Hyundai,14,,Electric,Automatic,56455,,4,,37840.25
+847,Ford,2022,1.3,Electric,Automatic,,,3,284,43968.05
+4,Hyundai,2017,2200 cc,Petrol,Automatic,51246,4,4,,54046.7
+1287,BMW,8,2.2,Electric,Automatic,60797,4,,331,42291.15
+1223,Tesla,7,3.2,Petrol,Automatic,,3,1,109,33105.7
+468,Honda,2006,4.8,Electric,Manual,90820,4,3,100,42576
+322,Toyota,2014,3.5,Electric,Automatic,101160,4,4,,44584
+6,Honda,,,Petrol,Automatic,94110,2,4,173,54182.5
+223,Toyota,,3.4,Petrol,Manual,7015,2,1,186,50466.25
+1375,BMW,2021,3.3,electric,Manual,,4,3,162,53547.25
+548,BMW,2014,2.1,ELECTRIC,Manual,172932,,,340,42867.4
+229,Ford,2019,4.8,Hybrid,Manual,116451,3,,305,60302.45
+40,Ford,2023,2600 cc,Petrol,Manual,62745,4,,356,63718.75
+543,Hyundai,12,,Diesel,Automatic,,3,2,,36605.8
+243,Toyota,,1500 cc,electric,Manual,,2,1,217,45399.25
+899,BMW,2014,,Hybrid,Automatic,55192,4,,182,-10000
+1134,BMW,2021,1.4,Electric,Automatic,168068,4,,338,44547.6
+1449,Hyundai,2005,1.6,Diesel,Automatic,131417,4,4,387,34816.15
+1869,Honda,,3.8,Diesel,Automatic,76934,3,,202,43860.3
+843,Honda,23,1500 cc,Hybrid,Automatic,108088,4,1,322,50673.6
+1419,Honda,,1.4,Diesel,Manual,101382,4,3,396,49188.9
+1654,Toyota,2016,2800 cc,Petrol,Manual,141169,,1,363,52231.55
+1970,Toyota,,1000 cc,Petrol,Automatic,,4,3,95,20840.25
+662,Toyota,2016,1.9,Petrol,Automatic,147108,,3,77,30753.6
+1211,Tesla,2013,2,Electric,Automatic,,3,1,200,36653.65
+315,Toyota,2021,3.3,Hybrid,Manual,21105,,1,329,-10000
+692,Ford,2006,3400 cc,Electric,Automatic,185119,3,2,165,32317.05
+1504,BMW,2018,1400 cc,Diesel,Manual,192266,2,4,,36846.7
+425,Toyota,2007,2.8,Diesel,Manual,39743,3,3,218,43239.85
+595,Ford,,,Diesel,Manual,,4,1,261,0
+1964,BMW,2006,3.1,Hybrid,Manual,160828,3,1,,31891.6
+623,Hyundai,2020,,Diesel,Automatic,101496,4,1,98,36028.2
+1171,Hyundai,2017,,Petrol,Automatic,134958,,,101,33798.1
+1044,Ford,2023,,Electric,Manual,170051,2,3,95,48773.45
+228,Hyundai,9,1.9,Petrol,Manual,,2,3,184,33949.95
+1118,BMW,6,3.7,Petrol,Automatic,119605,3,2,,40090.75
+1332,BMW,2023,2.8,Petrol,Manual,115454,2,3,224,53286.3
+1316,Tesla,2021,,Diesel,Automatic,,2,4,,54666.1
+67,Honda,2011,4.5,Hybrid,Automatic,193704,4,,133,41306.8
+25,Tesla,2016,1.4,Electric,Manual,,3,,,36202.1
+145,BMW,2019,2.7,Petrol,Automatic,91268,2,2,,47897.6
+537,Toyota,2021,1.6,Hybrid,Automatic,171129,2,3,340,48512.55
+812,Toyota,2014,2.4,Electric,Manual,25047,,2,362,-10000
+1467,Honda,2006,2.9,Petrol,Automatic,81515,,1,217,41002.25
+86,Ford,2014,1.8,Hybrid,Automatic,188623,2,2,80,30002.85
+1661,Tesla,2008,,Electric,Automatic,,,4,83,40158
+1646,BMW,19,2.5,Petrol,Manual,35531,2,2,117,46453.45
+1805,Honda,7,,Petrol,Manual,,2,,218,44550.1
+1818,Toyota,5,3.8,Electric,Automatic,196911,4,2,90,29777.45
+1577,BMW,2022,4900 cc,Electric,Automatic,18406,2,3,135,58434.7
+1145,Toyota,2018,2400 cc,electric,Manual,158014,3,1,286,49610.3
+363,Hyundai,2012,3.4,Petrol,Manual,139819,4,1,284,47693.05
+1612,Ford,,4.4,Diesel,Automatic,152733,4,3,130,37712.35
+1866,Toyota,2008,2.2,Petrol,Automatic,,2,1,188,39588.75
+1027,BMW,10,,Hybrid,Automatic,,,4,5000,64110.55
+1031,BMW,,3.3,Electric,Manual,,2,1,,39454.6
+1304,Toyota,2009,1.5,Petrol,Automatic,144596,3,1,90,27639.2
+1356,Honda,2012,,Hybrid,Automatic,105591,,2,389,44849.45
+1731,Tesla,,3.5,Diesel,Automatic,141464,3,4,114,38131.8
+666,Ford,2005,3.4,hybrid,Automatic,118694,2,,380,50519.3
+365,Tesla,12,,Hybrid,Automatic,160887,,1,,41638.65
+78,Honda,2017,2.6,Diesel,Manual,147487,4,1,172,41520.65
+28,Toyota,2023,2.7,Electric,Manual,15435,,,,55129.25
+1437,Honda,7,4900 cc,Petrol,Manual,136732,4,2,190,44559.4
+526,Honda,2009,1.9,Hybrid,Manual,156197,3,1,5000,36157.15
+1835,BMW,2016,1200 cc,PETROL,Manual,23891,2,3,130,37565.45
+56,Hyundai,2018,,Petrol,Automatic,,3,2,272,0
+639,Honda,2007,2.7,ELECTRIC,Automatic,,3,3,274,42850.25
+303,BMW,2023,3.6,Diesel,Automatic,104290,4,4,191,53293.5
+719,Toyota,2014,1.4,Hybrid,Manual,16136,4,4,261,44455.2
+625,Hyundai,2015,2.4,Petrol,Manual,186978,3,3,,37919.1
+8,BMW,,3.9,Petrol,Automatic,,,1,,61707.4
+804,Honda,2016,1.9,Electric,Manual,171229,3,,230,41405.55
+1050,Tesla,2011,,Electric,Automatic,,3,2,,49724.1
+337,BMW,,3.9,Hybrid,Automatic,,2,4,382,65628.65
+48,Ford,2005,3400 cc,electric,Manual,193104,,1,341,43533.8
+1764,Hyundai,2015,1.9,Diesel,Manual,61697,2,3,247,44931.15
+107,BMW,2016,,Electric,Manual,186004,2,,261,52889.8
+350,Toyota,7,4.3,Diesel,Automatic,158463,3,,217,44945.85
+1080,Tesla,,4400 cc,electric,Automatic,52573,3,,368,60818.35
+239,Honda,2015,2.6,Petrol,Automatic,,,3,99,-10000
+214,Toyota,2018,1.3,Diesel,Manual,17755,2,1,238,44278.25
+1776,BMW,,2.7,Diesel,Automatic,38038,,2,259,-10000
+1139,Ford,2020,2600 cc,Petrol,Automatic,24689,3,,,-10000
+794,Ford,2011,4.3,Electric,Automatic,,3,2,,44969.1
+1587,Tesla,2017,3.6,Hybrid,Automatic,132385,2,2,,47151.75
+1583,Hyundai,2013,,Diesel,Manual,23325,2,4,,41604.75
+1672,Honda,,,Petrol,Automatic,187403,,,81,23455.85
+524,Ford,2014,,Diesel,Automatic,151903,3,4,345,42538.85
+233,BMW,,2.7,Petrol,Automatic,63418,3,1,,41544.1
+645,Tesla,2022,1.7,Hybrid,Manual,96891,2,3,115,42696.45
+1508,BMW,,3.1,Electric,Manual,149905,2,1,303,47459.75
+534,Hyundai,2008,1.6,Petrol,Automatic,189935,4,1,265,-10000
+1942,Toyota,,2.6,Electric,Manual,184884,4,,198,31593.8
+604,Hyundai,,2500 cc,Electric,Manual,60479,,4,,45690.05
+1330,Hyundai,2006,2500 cc,Electric,Automatic,197927,3,2,,30140.65
+1075,Tesla,2020,4,Diesel,Manual,15715,4,1,216,60416.25
+1305,Honda,,,Diesel,Manual,,2,1,155,48857.7
+61,Ford,2017,3700 cc,Diesel,Manual,30192,2,4,128,46337.4
+1264,Hyundai,,1.6,Electric,Manual,,2,1,339,41570.35
+93,Honda,2016,4,Diesel,Manual,,4,1,177,48058.15
+667,Tesla,2007,,Electric,Manual,,,2,113,27123.6
+281,Ford,2005,1800 cc,Petrol,Manual,,2,2,161,25805.6
+1114,Honda,16,3.8,Diesel,Automatic,25169,2,4,219,54878.55
+360,Ford,2006,1.8,Diesel,Manual,,2,2,,25114.55
+1129,BMW,2012,2300 cc,Diesel,Automatic,88629,2,2,180,41651.55
+1170,Ford,,2.3,Hybrid,Manual,194313,,2,114,38005.35
+848,Honda,2008,2.4,diesel,Manual,5386,2,4,200,38250.7
+1522,Tesla,,2.1,Petrol,Automatic,84303,,1,,32732.85
+111,BMW,2013,1.9,DIESEL,Manual,15839,4,4,,33230.05
+43,Hyundai,2007,2900 cc,Diesel,Manual,148588,4,3,245,39293.6
+126,Ford,6,1.8,Diesel,Automatic,184428,2,4,339,35686.6
+205,Toyota,2021,3800 cc,Hybrid,Manual,134614,3,2,305,60116.3
+53,Honda,,1.4,Diesel,Automatic,14304,3,4,133,39019.8
+546,Honda,2010,1.6,Petrol,Automatic,102151,4,4,120,31042.45
+69,Honda,2021,,Electric,Automatic,21365,2,4,237,46261.75
+1741,Toyota,2022,,Electric,Automatic,,2,3,105,46256.85
+1548,BMW,2023,,Diesel,Manual,143579,3,1,394,64511.05
+184,Tesla,,,Electric,Manual,162826,4,3,152,50014.7
+138,Tesla,2012,4.6,Electric,Automatic,,3,4,198,52625.9
+900,BMW,2007,3.3,Hybrid,Automatic,163775,2,1,286,45288.25
+797,Hyundai,,4900 cc,PETROL,Automatic,46340,3,2,303,53865
+133,Tesla,2010,4.7,Hybrid,Automatic,49135,3,3,332,59547.25
+81,Honda,,2,Petrol,Manual,164815,,4,330,38815.25
+1987,Toyota,2006,4.6,Petrol,Manual,65110,4,3,329,53916.5
+1541,BMW,,4200 cc,Hybrid,Automatic,,2,3,,-10000
+542,Hyundai,2022,4.2,Electric,Manual,160146,,,,49170.7
+1669,BMW,,4.8,Diesel,Automatic,,2,4,106,45683.1
+984,Ford,2013,4,Electric,Manual,999999,2,1,99,52233.6
+166,Hyundai,2020,1300 cc,HYBRID,Manual,117143,4,2,347,48402.85
+249,BMW,2008,1.8,electric,Automatic,108107,3,2,299,40762.65
+447,Honda,2007,,Petrol,Manual,69591,4,2,92,30942.45
+1515,Ford,2015,,Petrol,Automatic,106489,2,,371,56002.55
+859,Tesla,2006,,Diesel,Manual,165527,2,4,106,-10000
+1212,BMW,2014,2.2,Diesel,Automatic,77959,4,,339,46810.05
+98,Hyundai,2009,3.9,Diesel,Automatic,67175,,4,350,55577.25
+1974,Ford,,3.7,Petrol,Manual,11277,3,4,176,54726.15
+738,Honda,2023,3700 cc,PETROL,Manual,66451,,3,377,63822.45
+1256,BMW,2012,,PETROL,Manual,23799,3,2,201,52873.05
+103,Toyota,,2000 cc,Electric,Automatic,168030,4,4,165,32798.5
+435,Ford,2022,5,Electric,Automatic,198475,4,2,359,65206.25
+75,Tesla,2012,3.4,Petrol,Automatic,,4,2,191,41880.65
+1792,Honda,2009,1.5,PETROL,Automatic,,3,4,294,38254.35
+1235,Ford,15,2.8,Electric,Automatic,,4,2,5000,53673.65
+919,Honda,,3.6,Diesel,Manual,,2,3,5000,60524.35
+1712,Hyundai,2009,2.4,Petrol,Automatic,184992,3,3,337,38566.4
+1671,BMW,,3.5,Diesel,Manual,,,,96,39844.6
+1621,Toyota,2018,3000 cc,Diesel,Manual,44023,2,3,82,44900.85
+763,BMW,2018,4.6,Electric,Automatic,105819,3,2,247,60584.05
+990,Ford,2021,3.1,Petrol,Manual,107658,3,,90,46065.1
+389,Toyota,2020,4.4,hybrid,Automatic,71249,2,,305,59519.55
+236,Tesla,2018,3.8,Diesel,Automatic,31745,,4,5000,46690.75
+1507,BMW,2017,2.6,Diesel,Automatic,34550,2,4,241,48014.5
+268,Honda,2015,4.4,Diesel,Automatic,85770,4,4,78,43144.5
+1188,Honda,,1.1,Electric,Automatic,132135,4,,,38459.25
+118,Ford,2005,3.7,Diesel,Manual,,4,,,33267.05
+1607,BMW,2010,2.3,Electric,Manual,67457,3,1,5000,47266.15
+674,Honda,2012,4.1,Petrol,Manual,,2,4,308,52212.3
+250,Ford,2017,2.6,Hybrid,Automatic,56529,4,2,296,55467.55
+1453,Hyundai,2012,3.1,HYBRID,Automatic,116769,2,4,286,46735.55
+1995,Ford,20,2.4,Hybrid,Manual,167887,4,4,168,39122.65
+95,Ford,2015,,Diesel,Manual,39112,4,1,263,52699.4
+34,Ford,,,Electric,Automatic,999999,,,,44889.05
+1464,Tesla,2018,1.8,Hybrid,Automatic,19925,3,3,167,44650.75
+1668,Hyundai,2012,1.2,Hybrid,Automatic,113730,3,4,84,27267.5
+449,Honda,,3.8,Petrol,Manual,120400,,4,310,48267
+717,Toyota,2012,4.7,Petrol,Manual,91649,3,,,47253.55
+1810,Ford,2018,4.6,Electric,Manual,30378,3,,246,57260.1
+1518,Hyundai,2021,4000 cc,Diesel,Manual,,,,144,46614.35
+1,Ford,2023,,Hybrid,Manual,180635,,,,34309.25
+1376,Ford,2023,4.5,Petrol,Manual,161290,4,3,329,62769.5
+1102,BMW,,3300 cc,Diesel,Automatic,96916,3,,236,0
+1109,Honda,2010,2.6,Hybrid,Manual,186056,3,,361,45206.2
+1227,Toyota,,2300 cc,ELECTRIC,Automatic,,3,2,,34255.6
+83,Ford,2018,,Diesel,Manual,197385,3,1,139,48448.75
+1289,Tesla,2017,1.6,Hybrid,Automatic,59555,3,3,231,42017.25
+677,Tesla,2012,3.3,Electric,Manual,58811,2,,213,48558.45
+1921,Ford,2021,4700 cc,hybrid,Manual,157215,,4,278,60269.25
+1047,Toyota,2023,,Hybrid,Automatic,137232,4,1,396,52145.4
+771,Hyundai,2007,4.6,Diesel,Automatic,,3,,,41855.35
+1947,Toyota,2019,4000 cc,hybrid,Automatic,90637,2,,,67042.15
+1281,Toyota,2012,,hybrid,Automatic,,4,2,250,47877
+1581,BMW,2013,3.9,Hybrid,Manual,128971,2,2,102,40283.45
+1489,Hyundai,2011,1.5,Electric,Manual,,,1,157,38057.55
+405,Hyundai,2005,2.4,Electric,Manual,198080,,4,87,23636
+1728,Hyundai,2017,3000 cc,Petrol,Automatic,52113,4,1,5000,52283.35
+1299,BMW,2023,3.5,Petrol,Automatic,134632,3,,,57872.4
+1341,Ford,2005,3.5,Electric,Automatic,,4,1,74,36102.05
+105,Toyota,19,1400 cc,Hybrid,Manual,105211,2,4,306,42277.45
+689,Toyota,2014,3.7,electric,Manual,150980,4,3,,51074
+1306,Tesla,,4.9,Petrol,Manual,78643,2,2,84,48761.85
+827,BMW,19,2.2,Hybrid,Manual,,,4,342,46701.7
+63,BMW,,,Petrol,Automatic,143518,2,1,226,48386.1
+853,Tesla,2006,3400 cc,Diesel,Manual,126716,,1,,49034.2
+1354,Hyundai,2009,4.1,hybrid,Automatic,112461,2,,358,53431.95
+224,Toyota,16,,Hybrid,Automatic,113154,3,2,82,33885.3
+146,Toyota,,2.8,Hybrid,Manual,,4,,332,43094.5
+1089,Ford,2013,1.3,Diesel,Automatic,78391,3,1,,39271.45
+374,BMW,2010,1100 cc,ELECTRIC,Automatic,156756,4,4,267,32058.2
+1421,Hyundai,2014,4.2,Petrol,Manual,,3,2,266,60414.2
+1143,Hyundai,10,1,Electric,Manual,192163,,,218,30718.85
+1827,Hyundai,2006,,Hybrid,Manual,,,1,263,27950.55
+1495,Honda,2023,1,Hybrid,Manual,,2,4,,38757.85
+1602,Ford,2012,2.4,Electric,Automatic,111723,4,2,153,36626.85
+1271,Toyota,,2.6,Electric,Manual,,4,3,,40619.55
+10,Hyundai,2022,1.3,Electric,Manual,,,4,218,40924.6
+450,Tesla,,3.8,hybrid,Manual,125533,3,,273,45062.35
+709,Hyundai,9,1.3,Diesel,Manual,63830,4,3,,44890.5
+256,BMW,2018,4200 cc,Hybrid,Automatic,155616,,,197,52287.2
+883,BMW,21,3100 cc,Electric,Automatic,49871,2,,377,60280.45
+390,Toyota,2016,2000 cc,Hybrid,Automatic,42361,2,3,235,46913.95
+909,Tesla,2016,2400 cc,Diesel,Automatic,,2,4,136,35869.6
+925,Toyota,16,1.9,Hybrid,Automatic,63847,4,4,301,0
+1704,Honda,,2,Electric,Automatic,77594,,3,72,35679.3
+1233,Toyota,2016,,Diesel,Automatic,153345,2,1,259,46112.75
+461,Toyota,2020,1.7,Electric,Manual,41382,3,2,248,47459.9
+1270,Hyundai,2023,1.5,Petrol,Automatic,77908,,,124,39790.6
+1760,Ford,2023,3800 cc,DIESEL,Manual,163731,4,1,,47426.45
+1169,Ford,,4200 cc,Diesel,Manual,68355,,2,363,61155.25
+959,Toyota,7,1.2,Hybrid,Manual,181554,3,1,171,28432.3
+502,Tesla,2005,2300 cc,Hybrid,Automatic,155188,2,1,287,39378.6
+740,Ford,,,Hybrid,Automatic,107395,,,150,45146.25
+1850,Hyundai,12,4.7,Hybrid,Automatic,88127,3,1,146,53910.65
+869,Honda,2006,4.5,Diesel,Manual,114935,2,2,93,40660.25
+732,Ford,2006,,Hybrid,Manual,141278,,2,175,41962.1
+540,BMW,,2.2,Diesel,Automatic,,3,4,271,32128.55
+1202,Ford,12,1.4,Electric,Manual,66821,3,2,320,44069.95
+698,Toyota,2014,,Petrol,Automatic,176963,,3,119,40419.85
+1393,Toyota,2022,,Electric,Manual,162483,3,4,,49313.85
+1377,Honda,2023,3200 cc,electric,Automatic,166637,3,,,47503.15
+1146,Toyota,2021,2,diesel,Automatic,43712,,1,,46661.4
+1032,Honda,2008,4500 cc,Petrol,Manual,172207,2,,139,43734.65
+373,Toyota,2006,2.7,Petrol,Automatic,179277,,4,166,27336.15
+668,Ford,2023,,DIESEL,Automatic,999999,3,2,224,45446.2
+1526,Ford,,3.2,Petrol,Automatic,61344,4,,298,54628.8
+358,Tesla,2017,2.3,Electric,Automatic,101213,3,,335,52708.35
+968,Ford,2010,,hybrid,Manual,10607,,1,201,43403.65
+784,BMW,2023,3.4,Hybrid,Automatic,999999,4,4,262,53570.4
+736,Ford,2021,1,Electric,Manual,121211,3,,104,-10000
+1036,Hyundai,2018,2.6,Diesel,Automatic,157540,,2,248,44909
+971,Hyundai,2015,,Electric,Automatic,,3,,291,48376.45
+1525,Toyota,2012,2.2,Diesel,Automatic,21978,,2,256,49011.1
+1487,Toyota,18,,Electric,Manual,123642,4,3,175,48796.9
+1524,Honda,2022,2,Diesel,Manual,,2,3,177,44325.95
+1491,Honda,2021,2.7,Petrol,Manual,35844,2,1,222,56698.8
+1643,Hyundai,,3.9,Petrol,Automatic,67643,,,276,51626.85
+1253,BMW,2016,,DIESEL,Automatic,75765,2,,324,61594.75
+1694,BMW,2015,3.7,Hybrid,Manual,144317,4,1,380,56404.15
+1750,Hyundai,2016,2.8,Petrol,Automatic,22920,3,3,148,49007
+1237,Hyundai,2017,4.7,Petrol,Manual,,,4,341,67813.65
+886,Toyota,2018,3.9,Hybrid,Automatic,44080,,4,188,50302
+80,Honda,,,HYBRID,Manual,26686,2,3,371,59006.7
+1173,BMW,2012,,Diesel,Automatic,191256,2,2,365,50202.2
+815,Hyundai,16,2.3,Petrol,Automatic,180963,4,,209,38999.85
+1286,BMW,2005,,Diesel,Automatic,92212,4,4,198,31797.4
+672,Tesla,2009,4000 cc,Electric,Automatic,137574,3,3,99,39997.3
+1532,Honda,2015,1.7,Electric,Manual,112954,4,4,323,40478.3
+58,Ford,2009,1.1,Diesel,Automatic,80591,3,4,243,33585.45
+134,BMW,2017,3.3,Diesel,Manual,999999,2,3,203,48685.65
+1141,BMW,,4.1,Diesel,Automatic,88251,3,4,328,58892.45
+934,Toyota,12,1.3,Diesel,Automatic,72264,4,,353,46087.8
+1685,Hyundai,2019,3.1,Petrol,Automatic,116375,,,318,50698.25
+824,Honda,,,Diesel,Automatic,16528,,3,5000,46225.6
+1215,Toyota,2015,4.2,electric,Automatic,33460,,2,,59881
+505,Honda,2011,4.3,electric,Automatic,35782,2,1,79,50133.9
+1775,Hyundai,,2200 cc,Diesel,Automatic,132522,3,2,90,37586.9
+348,Ford,5,3800 cc,Diesel,Automatic,171846,2,3,,36191.7
+387,Honda,2016,5,Diesel,Automatic,57137,2,2,355,64242.15
+1025,Tesla,23,5,PETROL,Manual,134188,3,4,253,58698.6
+895,Hyundai,2007,2,Electric,Manual,190041,2,3,153,29690.95
+829,Honda,2015,,Diesel,Automatic,147251,4,4,347,42061.45
+1893,Tesla,2009,,Electric,Automatic,,4,,,50236.6
+476,Hyundai,2017,3.3,Petrol,Manual,164011,2,1,369,55410.45
+1471,BMW,20,3.3,Petrol,Manual,,4,2,350,63187.45
+1448,BMW,2013,,Diesel,Automatic,108064,2,3,139,46430.8
+1582,Hyundai,11,3.3,Petrol,Automatic,,2,,5000,42255.15
+653,Hyundai,2015,3,Electric,Manual,84915,,4,,55336.25
+173,Tesla,5,2.2,Hybrid,Automatic,138873,,,279,0
+1150,Toyota,,,Petrol,Automatic,27551,2,4,,48620.45
+39,Ford,,2.4,DIESEL,Automatic,133701,3,1,362,46695.95
+714,BMW,2007,4.7,Electric,Automatic,124712,,2,,44962.4
+91,Honda,2012,,Hybrid,Manual,119110,,2,81,32736.5
+1937,Honda,2013,4.8,Petrol,Manual,52632,2,,350,61564.4
+1206,Honda,,3.6,Electric,Manual,59796,2,2,171,54806.2
+876,Honda,16,4500 cc,Petrol,Automatic,179223,4,2,,57366.85
+1352,BMW,2012,,Diesel,Manual,13630,3,4,221,37921.5
+1890,Tesla,2008,1.4,HYBRID,Manual,142405,3,1,225,33348.75
+1094,Ford,2006,3200 cc,Hybrid,Manual,155214,2,1,200,36191.3
+1156,Hyundai,9,3.4,Diesel,Manual,23756,4,4,164,42864.2
+1782,Honda,2014,1.4,Hybrid,Manual,115740,3,2,250,40255
+1959,Honda,2007,3900 cc,Electric,Automatic,5255,3,,143,43433.25
+500,Ford,20,4.4,Hybrid,Automatic,74778,3,2,217,59398.1
+339,Hyundai,2008,1.8,Hybrid,Manual,143595,2,2,,-10000
+1189,Tesla,,2.1,Electric,Manual,159195,3,3,148,37386.25
+29,Toyota,2013,4.9,Diesel,Automatic,189983,,3,150,47514.85
+1218,Toyota,2018,,Petrol,Manual,36017,2,,247,53720.15
+1400,Honda,2007,,Diesel,Automatic,88609,2,3,105,34114.55
+1821,BMW,2015,,petrol,Manual,83343,,3,180,44455.85
+946,Tesla,2023,1.9,Hybrid,Manual,127366,4,,149,40949.7
+170,Ford,2022,4.3,Electric,Manual,,,3,273,53163.75
+1405,Hyundai,2021,3.6,Hybrid,Manual,,2,3,338,56679.7
+1198,Ford,2022,,Petrol,Automatic,51978,3,4,385,65150.1
+1254,Ford,,2.7,Electric,Manual,28772,,1,,49125.4
+1614,Tesla,2007,1.6,Hybrid,Manual,33690,4,3,76,30161.5
+913,Ford,2008,2.6,Hybrid,Automatic,199380,2,4,268,35717
+492,Tesla,2013,,Diesel,Automatic,113144,4,,134,31025.8
+954,Honda,,,Petrol,Automatic,128145,3,2,274,41692.75
+1098,Hyundai,19,4.9,hybrid,Automatic,125725,3,,83,50738.75
+1033,BMW,2012,2.2,Electric,Manual,78631,2,3,77,32815.45
+588,Toyota,15,1.9,Hybrid,Manual,150707,2,1,100,35093.65
+751,Toyota,2019,4.3,Diesel,Manual,182804,4,2,128,46596.8
+658,Hyundai,,,Petrol,Automatic,,3,,318,60013.9
+235,Toyota,2010,3800 cc,Diesel,Automatic,137826,3,2,,49262.7
+733,Ford,2022,4300 cc,PETROL,Manual,,2,,352,65223.15
+1989,Honda,2009,2.3,HYBRID,Manual,50213,3,2,271,46463.35
+1633,Tesla,2010,2.3,Petrol,Automatic,163330,3,3,264,34920.5
+1157,BMW,2021,2.6,Hybrid,Manual,170723,3,1,115,41952.85
+1470,BMW,10,3.4,Petrol,Manual,999999,4,3,127,36648.3
+1425,BMW,,4.7,Diesel,Manual,,4,3,5000,50340.65
+1628,Hyundai,2018,2.3,diesel,Automatic,124107,,3,99,39775.65
+935,BMW,,2.6,Hybrid,Manual,78168,4,,,41088.6
+1210,Toyota,2006,3.8,Diesel,Manual,9023,3,,,53773.85
+1066,Hyundai,2018,3.7,Hybrid,Manual,125385,,1,106,48020.75
+109,Toyota,2018,1.1,Petrol,Manual,999999,2,1,175,38190.25
+1543,BMW,,1.1,diesel,Automatic,73580,3,1,278,50001
+569,Toyota,2017,3,Petrol,Manual,79723,4,3,,45832.85
+1168,Hyundai,2015,,Electric,Manual,165826,2,1,5000,46370.7
+1175,BMW,2023,,Diesel,Automatic,177905,3,1,260,49014.75
+891,Toyota,13,4.4,Diesel,Automatic,,2,3,,52174.55
+948,BMW,2016,4.7,Hybrid,Automatic,42405,3,2,,61574.75
+1049,Tesla,2017,,Diesel,Manual,,3,3,81,32451.15
+1353,Ford,,3.4,Electric,Automatic,999999,4,1,177,52691.9
+1778,BMW,,4.5,Diesel,Automatic,43138,,,172,56694.1
+1447,Toyota,9,1200 cc,Petrol,Manual,145118,3,4,339,32995.1
+885,BMW,2008,2.7,Petrol,Manual,,2,2,,39225.05
+1673,Honda,2013,2,Electric,Manual,,2,3,,36334.1
+851,Honda,2005,4.3,diesel,Automatic,,2,4,109,39153.3
+735,Honda,2023,1.2,Diesel,Manual,54950,4,,215,44066.5
+718,Honda,2011,,DIESEL,Automatic,127649,4,1,,40820.55
+455,Honda,2006,3.4,Hybrid,Automatic,86678,2,2,340,49146.1
+265,Ford,2021,3100 cc,HYBRID,Automatic,181384,,1,114,43376.8
+76,Hyundai,2016,3.8,Diesel,Manual,58517,4,3,387,60775.15
+1658,Tesla,,1400 cc,Hybrid,Manual,89274,,4,272,33706.3
+445,Ford,2013,,DIESEL,Automatic,136708,4,,328,46935.6
+396,Honda,2012,4,Petrol,Manual,,,1,189,45814.4
+177,Ford,,3.1,Diesel,Automatic,63601,2,1,375,55550.95
+1043,Toyota,2018,3.8,Diesel,Automatic,125938,2,1,124,47531.1
+1736,BMW,5,1.9,HYBRID,Automatic,,3,2,104,28934.35
+1402,Hyundai,,,ELECTRIC,Manual,106490,3,4,156,32178.5
+1381,Honda,2010,1.2,Diesel,Automatic,137955,4,4,139,26078.25
+596,Toyota,2009,1.9,Hybrid,Automatic,,,1,220,41571
+62,Hyundai,,3.8,Hybrid,Automatic,160794,2,2,,36860.3
+1297,Toyota,2015,1.3,Petrol,Automatic,172731,3,1,94,26880.45
+873,Ford,2020,3900 cc,Hybrid,Automatic,177026,2,3,349,57487.7
+1490,BMW,,,Electric,Automatic,,3,2,261,34075.8
+1879,Tesla,2012,,Diesel,Manual,,4,4,,55208.45
+279,Toyota,2008,4.2,Petrol,Manual,125457,3,4,222,44013.15
+37,Tesla,2010,,Petrol,Manual,163696,3,,318,47743.2
+1976,Ford,2012,3.2,Petrol,Automatic,138332,2,,83,36110.4
+663,Toyota,,,Diesel,Automatic,175308,,1,344,40999.6
+1954,Honda,2008,,hybrid,Manual,102551,2,2,251,39582.45
+1445,Tesla,,4.2,Diesel,Automatic,,,1,,43731.1
+978,Hyundai,2007,1.4,Petrol,Manual,38617,4,,,36045.15
+1572,Hyundai,2011,4.7,Diesel,Manual,33451,3,2,137,53152.45
+739,Honda,2017,,hybrid,Automatic,,2,2,,45462.2
+192,Toyota,2013,3200 cc,Hybrid,Automatic,,3,2,241,48245.05
+920,Hyundai,,,Petrol,Manual,,2,3,101,49596.85
+457,Hyundai,2008,,Electric,Manual,15778,3,2,,49446.1
+676,BMW,2020,3.7,Electric,Manual,47865,3,3,191,52824.75
+761,Tesla,2010,,Diesel,Automatic,173102,4,4,,30900.9
+1808,Hyundai,21,4.6,Diesel,Automatic,93356,,4,319,63729.2
+1603,Hyundai,,1.2,Petrol,Manual,7881,,4,226,37793.95
+729,Ford,2009,4,Electric,Automatic,5916,2,2,,53576.2
+413,Honda,2022,,Petrol,Manual,190221,,4,,41326.95
+1099,Tesla,,1.2,Petrol,Manual,999999,3,2,225,33495.1
+826,Tesla,2010,2.8,Hybrid,Automatic,185680,2,2,327,42540
+1640,Ford,2020,,Diesel,Manual,,4,4,240,57119.8
+617,Ford,2014,2.1,Hybrid,Manual,83947,3,,220,43160.65
+115,Honda,2010,2.8,Hybrid,Manual,176304,3,4,206,35924.8
+418,Honda,2013,3.3,Hybrid,Manual,169329,,4,194,42988.55
+1911,Hyundai,2013,2.4,Hybrid,Manual,87494,4,,70,38600.3
+970,Toyota,2016,,Electric,Manual,131406,3,2,377,47726.7
+605,Toyota,,,petrol,Manual,135833,3,,258,52299.35
+1919,Toyota,,,hybrid,Automatic,164156,2,,385,40812.2
+90,Hyundai,2009,1,Diesel,Automatic,,2,4,100,31065.55
+849,Tesla,2014,3.2,diesel,Automatic,35020,2,2,217,52067
+1520,Hyundai,2021,3.3,diesel,Automatic,19126,4,3,373,66363.7
+1918,Hyundai,19,2.9,Diesel,Manual,57132,3,4,86,42137.4
+754,Hyundai,,3100 cc,Diesel,Automatic,28572,2,2,,41073.4
+499,Hyundai,2011,2.9,Hybrid,Manual,123499,2,4,,41905.05
+1277,Tesla,2021,,Electric,Automatic,61174,4,,392,63374.3
+1326,BMW,,2500 cc,Hybrid,Automatic,47464,3,4,120,41644.8
+12,BMW,2009,2.1,DIESEL,Automatic,,3,,325,49052.9
+397,BMW,2009,,Electric,Automatic,168616,4,4,,-10000
+285,Toyota,2019,,Diesel,Automatic,87806,3,2,297,55973.7
+1067,Honda,2013,3.3,petrol,Manual,145073,2,2,,44101.35
+1192,Honda,2022,4.4,Hybrid,Automatic,116491,3,3,354,61843.45
+1745,BMW,2013,,Diesel,Manual,88108,2,3,257,44635.6
+691,Hyundai,2011,2.1,Petrol,Automatic,180430,2,,345,40402.5
+1753,BMW,2022,,Petrol,Manual,35985,3,1,198,64039.75
+1876,Hyundai,2010,1.4,Hybrid,Automatic,5036,2,4,,36881.2
+690,BMW,,4.7,ELECTRIC,Manual,193347,3,2,371,0
+852,Honda,,4.3,Petrol,Automatic,,,,190,-10000
+160,Ford,2008,,Petrol,Manual,172893,2,4,,45504.35
+896,Honda,12,4.4,Petrol,Manual,16292,3,4,366,59741.4
+1576,Honda,2020,3.8,Petrol,Manual,17150,3,4,356,64381.5
+258,Ford,2007,2.9,Electric,Automatic,34381,2,,,44152.95
+336,BMW,2011,2.9,Petrol,Automatic,55893,4,2,280,46191.35
+1880,Honda,2011,1.1,Electric,Manual,85738,,3,234,34614.1
+1040,Ford,2010,,ELECTRIC,Automatic,73304,3,3,311,52852.8
+516,Toyota,2011,1.7,PETROL,Automatic,999999,2,2,,30635.5
+1349,Hyundai,2021,3.5,Petrol,Manual,30595,4,,,54949.25
+1016,Tesla,,3.7,hybrid,Manual,115290,4,1,297,50113.5
+769,Honda,14,3.3,diesel,Automatic,154229,,3,335,46847.55
+1747,Ford,,4.5,Hybrid,Manual,186593,3,1,211,47356.35
+762,Honda,2019,3.2,Electric,Automatic,,3,3,225,0
+1247,Honda,2013,3.6,hybrid,Manual,,4,,352,49471.35
+1204,Hyundai,2005,3.2,Diesel,Manual,74224,,,,51557.8
+1468,Ford,17,2.7,Electric,Manual,141427,3,3,213,46108.65
+1984,Tesla,14,2.4,Petrol,Manual,155494,3,1,105,37279.3
+522,Ford,2010,2.1,Petrol,Manual,,4,3,218,39456
+23,Ford,9,2.7,Hybrid,Automatic,86718,2,,342,50356.1
+357,Hyundai,8,3.5,DIESEL,Manual,113397,4,4,98,35191.15
+1278,Tesla,,4.5,petrol,Automatic,42743,,,,57439.85
+1313,Honda,2021,4.7,Diesel,Automatic,,3,3,,63774.7
+1683,Ford,22,2.4,Petrol,Automatic,,4,4,112,42297.5
+341,Toyota,2014,2,diesel,Automatic,164511,3,,228,36898.45
+432,Hyundai,2021,2.4,Electric,Manual,149938,3,4,295,49839.1
+474,Toyota,2017,2.1,Petrol,Manual,70226,,3,358,53040.7
+218,Honda,13,,Diesel,Automatic,174169,2,3,,42926.55
+912,Toyota,,,Hybrid,Automatic,,4,3,221,53860.4
+1228,Tesla,2020,1.2,Petrol,Manual,47215,2,4,90,35089.25
+1597,Ford,2017,,DIESEL,Automatic,,2,2,201,48464.95
+1012,BMW,2019,2600 cc,Diesel,Manual,31962,3,3,,43614.9
+1950,Honda,2021,1.7,Electric,Manual,156969,2,2,227,41220.55
+94,Toyota,2005,4.7,Hybrid,Automatic,,2,4,392,58769
+1009,Tesla,,4.6,Petrol,Manual,19439,,,,58252.05
+1071,Toyota,6,1900 cc,Hybrid,Manual,172499,2,4,180,28026.05
+1093,Tesla,,2.7,Diesel,Automatic,21571,2,4,321,56765.45
+1915,Tesla,2021,,ELECTRIC,Automatic,,,4,5000,59237.45
+1309,Ford,2010,1.2,Petrol,Automatic,183775,3,,374,34444.25
+697,Toyota,2008,,Diesel,Manual,109733,3,4,127,41548.35
+1828,Ford,,2500 cc,HYBRID,Automatic,75283,4,3,116,43343.85
+997,Hyundai,2020,2.1,Petrol,Manual,22772,4,4,243,47440.4
+154,Hyundai,2019,2.2,petrol,Manual,,2,4,258,49782.25
+1100,Ford,2016,4.6,Diesel,Automatic,36218,2,2,99,55084.1
+1719,Honda,,4.4,ELECTRIC,Automatic,64252,3,2,251,61650.4
+1998,Hyundai,2022,4100 cc,Diesel,Manual,104372,4,3,191,55714.4
+790,BMW,,1.7,Diesel,Automatic,15207,2,4,,31205.65
+581,Honda,2023,1.8,Electric,Automatic,127834,3,,244,42507.3
+704,Hyundai,2015,3800 cc,Petrol,Manual,85992,4,,135,47879.4
+1213,Hyundai,6,3.5,Diesel,Automatic,44218,4,,274,45685.1
+1296,Honda,,4.3,Petrol,Manual,149916,,1,185,50371.2
+1666,Honda,2012,2.6,Hybrid,Automatic,59078,4,2,230,46044.1
+1261,Hyundai,2011,,Hybrid,Automatic,132219,3,1,296,58498.05
+488,Ford,2006,4.5,Petrol,Manual,121850,3,3,142,39560.5
+560,Toyota,2022,4.1,Petrol,Automatic,107192,2,2,315,62966.4
+1142,Ford,,1.5,Hybrid,Manual,193392,3,4,355,44139.4
+1120,Tesla,2013,,Electric,Manual,136756,2,3,73,30917.2
+802,Hyundai,2016,3.8,Diesel,Automatic,80320,3,2,168,47891
+513,Honda,2022,,Petrol,Automatic,149980,4,,,44251
+634,BMW,2022,,Electric,Manual,148572,2,1,131,47973.4
+1922,Tesla,2005,2700 cc,electric,Manual,96627,3,2,110,31533.65
+1788,Tesla,2012,1.7,Hybrid,Automatic,73447,2,1,,42104.65
+1546,Tesla,2020,,Diesel,Manual,114071,,3,338,56675.45
+1151,Tesla,2021,3.3,HYBRID,Automatic,53068,,,109,50549.6
+791,Toyota,10,3300 cc,hybrid,Manual,32757,3,4,,51337.15
+117,Toyota,2009,3.4,Hybrid,Automatic,30651,4,,,49362.45
+741,Honda,2010,4.5,petrol,Manual,129121,3,,173,48317.95
+1691,Ford,2014,4900 cc,Petrol,Manual,134198,4,1,259,57929.1
+1082,Ford,22,3.9,Electric,Manual,,2,,,67866
+831,Toyota,2020,3.7,Diesel,Automatic,17076,2,4,,51961.2
+120,Ford,,4.8,Diesel,Automatic,999999,,4,128,48620.8
+657,BMW,2006,,Petrol,Automatic,80147,2,4,286,39685.65
+1908,BMW,2014,,Electric,Automatic,33546,4,2,119,39490.7
+636,Honda,,4,Hybrid,Manual,66480,,4,206,55721
+370,Ford,2010,1.4,Electric,Manual,197581,2,2,262,31672.95
+269,Tesla,2011,2.9,Hybrid,Manual,57726,2,2,156,39614.7
+656,Tesla,2022,3.2,Petrol,Manual,53624,2,1,70,49778.8
+936,Hyundai,5,,Hybrid,Manual,148115,4,3,158,22859.25
+823,Honda,2022,4.2,Diesel,Automatic,43165,3,3,5000,55372.75
+867,Hyundai,,2.7,Diesel,Manual,50802,2,1,393,47871.9
+47,Honda,,4.9,Hybrid,Automatic,,3,,258,0
+1374,Ford,2010,3.3,Hybrid,Automatic,9761,3,,285,50829.95
+1709,Honda,2022,,Electric,Automatic,,4,1,334,69079.3
+992,Honda,2016,,Diesel,Manual,91158,4,1,105,44800.1
+877,Tesla,2019,4.7,Electric,Automatic,153112,4,3,328,63021.4
+774,Tesla,2021,1,Hybrid,Automatic,,3,,248,41355.95
+1220,Hyundai,2023,2.9,electric,Automatic,167062,4,,315,51958.9
+2000,Honda,2012,1.7,Electric,Automatic,19706,3,1,165,40687.7
+5,Hyundai,12,2.4,Electric,Manual,147233,,4,290,38010.35
+1004,Tesla,2010,3.8,Electric,Automatic,999999,2,1,252,52756.2
+1724,Honda,2022,3900 cc,Hybrid,Manual,13720,2,2,5000,68763
+264,BMW,2006,3.9,Hybrid,Automatic,,3,2,,35517.35
+1570,Honda,2009,4.9,hybrid,Manual,91984,4,4,122,44249.8
+1831,Hyundai,2009,2.1,Electric,Automatic,196083,2,3,,35836.85
+444,BMW,2018,3700 cc,Electric,Automatic,122907,2,1,105,47667.65
+1003,Tesla,2011,2.6,ELECTRIC,Manual,177704,4,2,240,40497.8
+1078,Toyota,,1500 cc,Diesel,Automatic,,3,1,75,34708.8
+838,Toyota,2009,4.9,Electric,Manual,84360,3,1,228,53557
+1791,Ford,,3.5,Diesel,Manual,,3,4,333,50768.2
+305,Hyundai,,1000 cc,PETROL,Automatic,29142,,4,377,44964.9
+1366,Ford,2016,3,Electric,Automatic,,3,4,369,58723.65
+1558,Honda,2016,,Hybrid,Automatic,90973,,4,121,-10000
+314,Ford,2005,4.1,Electric,Automatic,52176,,2,,45911.2
+150,Tesla,2022,4.3,Diesel,Automatic,27228,3,2,372,70167.6
+1149,BMW,2005,4.4,Hybrid,Automatic,25478,3,1,,47353.1
+1214,Tesla,2023,4600 cc,Petrol,Manual,148285,,,288,59302.75
+575,Hyundai,2012,4.4,Electric,Automatic,188206,3,1,297,50185.7
+51,Tesla,2008,,Petrol,Manual,137797,4,3,115,42674.15
+1553,Tesla,,2.1,diesel,Automatic,,,1,351,55691.35
+727,Toyota,2018,2.9,Hybrid,Automatic,64155,3,,,47365.25
+834,Hyundai,16,2.9,Hybrid,Manual,,3,4,285,46029.75
+1378,Tesla,20,4.8,Petrol,Manual,107654,3,2,,0
+1116,Honda,,4.2,Electric,Manual,,4,4,340,51459.8
+1167,Hyundai,2023,5,Petrol,Manual,72428,4,4,70,53474.6
+471,Toyota,2008,2.6,Hybrid,Automatic,67543,2,3,226,41438.85
+972,Ford,6,4.3,hybrid,Manual,154666,2,,242,48078.7
+654,Hyundai,2015,1.2,Diesel,Automatic,140311,4,2,396,44325.45
+400,Hyundai,2005,2,Petrol,Automatic,,3,1,,30955
+512,Honda,2011,1.9,Hybrid,Automatic,170029,2,1,197,0
+321,BMW,,,Petrol,Automatic,,2,1,330,55819.05
+20,Ford,2011,,Diesel,Automatic,180505,2,,88,32714.75
+685,Ford,7,1.9,Electric,Automatic,122729,3,4,,26591.55
+36,Tesla,2008,,Diesel,Automatic,113541,2,,,49493.95
+903,Honda,2022,2.1,Electric,Automatic,72650,4,1,388,58563.5
+1779,Tesla,2016,4.6,Diesel,Automatic,999999,4,4,168,48544.9
+828,BMW,2022,4.7,Electric,Automatic,42136,3,4,343,66001.2
+1854,BMW,2020,1300 cc,Electric,Manual,999999,3,4,198,42130.8
+408,Tesla,2010,,Diesel,Automatic,5432,2,4,330,50660.4
+921,BMW,,1.5,Electric,Automatic,,2,2,156,35972.8
+538,Toyota,2015,1.3,Electric,Manual,176210,,4,179,33226.5
+759,BMW,2019,2700 cc,Electric,Manual,189736,3,,181,41579.2
+1905,Hyundai,2012,1.8,Diesel,Manual,107201,3,,,34078.95
+1063,Honda,2015,3700 cc,Electric,Automatic,23344,2,,181,48657.8
+1200,Ford,,1.3,Hybrid,Automatic,135621,4,2,228,41973.95
+246,BMW,2015,2300 cc,Electric,Manual,14795,3,1,92,39641.25
+1417,Toyota,2020,2.6,Hybrid,Automatic,61782,3,2,236,-10000
+1128,Hyundai,2010,3.9,Electric,Automatic,54582,3,2,85,43044.9
+785,Toyota,2009,4,Electric,Manual,,2,4,374,50036.1
+1743,Honda,2016,,DIESEL,Manual,26381,4,3,346,58052.95
+490,Toyota,2022,1.8,DIESEL,Automatic,162220,4,,255,46430
+155,Ford,2012,3,Hybrid,Automatic,150800,3,1,366,53026
+962,Honda,2006,4.9,DIESEL,Manual,24977,,,,59262.15
+854,BMW,15,,Electric,Automatic,192486,4,4,189,37707.7
+1312,BMW,2013,,Petrol,Manual,53591,2,2,,55565.45
+626,Hyundai,2014,1.4,Electric,Manual,,3,1,376,46684.2
+686,Ford,,2.4,Diesel,Manual,175231,,,,40568.45
+1562,Honda,2019,3,Petrol,Manual,,2,4,,0
+570,Hyundai,2023,4,Petrol,Automatic,,4,2,177,53028.3
+1909,Hyundai,14,2.5,Hybrid,Manual,,3,4,191,34200.5
+18,Tesla,2019,,Petrol,Automatic,123371,,1,,67784.45
+128,BMW,2011,4,Electric,Manual,155492,2,2,72,38071.4
+1347,Honda,2008,3.4,Diesel,Manual,,3,1,310,46563.3
+1280,Hyundai,9,2.4,Hybrid,Manual,135288,4,4,343,43850.6
+1969,Toyota,,1.8,Electric,Automatic,,2,2,155,44018.65
+928,BMW,20,2.7,Petrol,Automatic,123906,3,2,97,42801.7
+981,Tesla,2005,4500 cc,Diesel,Manual,,3,,240,42981.45
+1965,BMW,8,3.8,Petrol,Manual,66596,2,2,372,53931.2
+191,BMW,2017,2.6,Hybrid,Automatic,131839,2,4,217,44971.05
+1140,Tesla,2017,3.9,Electric,Automatic,186762,2,2,356,53779.9
+993,BMW,2015,4.2,Petrol,Manual,60264,4,4,372,60917.8
+1956,Honda,2021,,Electric,Manual,,,4,284,51743.25
+1657,BMW,2015,3.8,Petrol,Manual,,3,1,196,53738.2
+607,Ford,2019,1.3,Electric,Automatic,,3,,159,38805.1
+181,Toyota,2008,4200 cc,Diesel,Automatic,170640,2,2,204,41728
+302,Toyota,2022,3.9,Hybrid,Manual,181454,4,,165,48703.3
+497,Honda,2018,3.5,Electric,Manual,196385,2,3,,37587.75
+1721,Tesla,2009,1.7,Diesel,Automatic,,3,4,342,37315.2
+1710,Honda,21,2.7,Hybrid,Automatic,185564,4,2,296,47769.8
+1888,BMW,2010,1.6,Hybrid,Automatic,,3,2,162,36763.5
+1992,Honda,,2.6,Petrol,Automatic,135842,4,,,46721.9
+518,Hyundai,2011,4.9,Petrol,Manual,183554,2,1,5000,50117.3
+1985,Honda,2008,3600 cc,Electric,Manual,171685,3,,236,43157.75
+1070,Hyundai,12,4.1,Hybrid,Automatic,86144,4,3,,42970.8
+477,Tesla,18,3400 cc,Electric,Automatic,,3,,82,36892.15
+158,BMW,,4.7,Diesel,Manual,197828,3,4,330,0
+1244,BMW,2008,2400 cc,Diesel,Automatic,,4,4,100,31390.45
+1196,Toyota,2005,1400 cc,Electric,Automatic,,,2,,34863.3
+17,Tesla,7,2.5,petrol,Automatic,,,3,,-10000
+1536,Tesla,2016,2.6,Diesel,Manual,58333,4,3,,50289.35
+1073,Toyota,2018,1900 cc,Electric,Manual,66160,3,3,254,46860
+1972,Ford,2005,4.9,Hybrid,Automatic,67863,2,2,164,48441.85
+547,Hyundai,2014,,petrol,Manual,,2,2,181,47750.7
+1540,Toyota,2019,,Electric,Automatic,170043,,4,343,53853.85
+659,Toyota,2022,1.6,Electric,Automatic,147181,2,3,138,38765.95
+1626,Honda,2021,1.5,Diesel,Automatic,116654,4,2,389,54331.3
+1020,BMW,2013,4,Electric,Manual,,2,4,231,48574
+1663,Toyota,2023,,Diesel,Manual,60486,3,2,5000,63814.7
+1505,Hyundai,2019,3.5,Diesel,Manual,87001,,1,338,59543.95
+960,Hyundai,2005,3.4,Petrol,Automatic,5209,2,2,82,40185.55
+1882,BMW,2010,2.3,Hybrid,Automatic,65071,2,1,114,39731.45
+284,BMW,,,Electric,Automatic,145548,2,2,111,34113.6
+798,Tesla,2008,2.7,Hybrid,Automatic,188306,,4,151,32725.7
+1627,Hyundai,2008,4800 cc,Hybrid,Manual,150512,4,3,,50827.4
+226,Tesla,2006,2.6,Diesel,Automatic,74306,3,1,,43637.7
+27,Ford,2021,2.1,Diesel,Manual,,,2,246,54538.35
+1771,Toyota,2012,1900 cc,ELECTRIC,Automatic,195972,,3,192,29672.4
+438,Hyundai,2014,,Diesel,Automatic,999999,4,1,227,56812.35
+1949,Ford,,3500 cc,Electric,Automatic,112334,4,1,346,45435.3
+1389,Tesla,2022,1300 cc,Electric,Manual,145710,2,,252,44098.5
+230,Honda,2016,3.5,Diesel,Manual,23263,3,3,79,47563.85
+38,BMW,11,2.7,Diesel,Automatic,,,4,309,44302.3
+750,Toyota,2021,2.7,Hybrid,Manual,,2,2,312,54093.2
+1046,Ford,2014,,Electric,Manual,60107,4,1,361,63108.65
+1399,Ford,2017,1600 cc,Electric,Automatic,,2,,235,39684.9
+470,Tesla,,3,Petrol,Manual,999999,2,1,276,41070.4
+1693,Toyota,,,ELECTRIC,Manual,133614,2,4,371,50566.3
+1968,Tesla,,1.5,Hybrid,Manual,60032,3,,,-10000
+688,Toyota,2015,4.8,Diesel,Manual,,4,,,48770.9
+1844,Toyota,2018,4.1,petrol,Automatic,,2,,107,0
+640,Honda,2011,3400 cc,Petrol,Automatic,19318,3,1,,53288.1
+1713,Ford,2013,1200 cc,Electric,Manual,51766,3,2,185,34088.7
+1219,Tesla,2022,3600 cc,Petrol,Automatic,97038,2,3,,46712.1
+1159,Toyota,2021,,Petrol,Automatic,185378,3,1,,49378.1
+1416,Hyundai,2018,2.3,Electric,Automatic,64980,2,4,,52214
+1528,Honda,9,2.7,DIESEL,Automatic,,3,,388,55575.25
+1656,Honda,2020,4.3,Hybrid,Automatic,164465,4,,85,45822.75
+1301,Honda,,4.1,Diesel,Manual,47322,4,,390,57917.9
+1823,Honda,2013,4,Electric,Automatic,141564,2,3,,53499.8
+801,Hyundai,,,Electric,Manual,184743,3,3,347,44098.85
+1604,Toyota,8,2.9,ELECTRIC,Automatic,50913,2,,154,38544.35
+161,Honda,2005,2.6,Electric,Manual,35615,,3,330,45371.25
+957,BMW,2010,4.1,Petrol,Automatic,108021,3,4,5000,43726.95
+1187,Tesla,18,1.7,Diesel,Automatic,16695,4,,307,50497.25
+822,Honda,8,2.5,Hybrid,Automatic,58010,2,,185,39287.5
+1682,Toyota,2009,,diesel,Automatic,157133,,1,,39264.35
+878,Hyundai,2012,4.7,Petrol,Manual,49772,4,,154,51392.4
+914,Honda,,,Petrol,Manual,,3,,158,50256.35
+153,BMW,2012,1100 cc,Diesel,Automatic,,,,119,32598.05
+1871,BMW,2006,,Hybrid,Automatic,82257,4,4,254,47835.15
+1777,Tesla,2021,2.5,Diesel,Automatic,,3,2,294,48700
+510,Honda,2008,1.3,Electric,Automatic,,4,4,182,26390.75
+1136,Ford,2012,,Hybrid,Automatic,,2,4,142,51962.4
+1251,Toyota,2007,2.6,Diesel,Automatic,172207,4,2,5000,34961.65
+1684,Tesla,,2.4,Electric,Manual,,,3,,47476.55
+104,Toyota,,,Hybrid,Manual,137767,2,1,292,56146.65
+1446,BMW,12,4.5,Hybrid,Manual,32843,4,1,237,58038.85
+1444,Ford,2017,4300 cc,Diesel,Automatic,74506,4,,82,-10000
+587,Hyundai,2008,3.6,diesel,Manual,,2,2,138,37088.3
+1769,BMW,,,Diesel,Manual,84164,3,,288,46357.8
+1144,Tesla,2021,3.8,Electric,Manual,111565,,1,259,56841.75
+54,Toyota,2016,,Petrol,Automatic,,,3,200,49124.25
+152,Hyundai,2021,2.8,Diesel,Automatic,82924,2,,356,54500.8
+404,Ford,,1.1,Diesel,Automatic,184357,,,,34019.15
+1943,Toyota,2021,1.2,Diesel,Automatic,23895,2,,301,49895.25
+208,Ford,2016,1.7,Petrol,Automatic,62450,2,1,,56037.5
+1895,Tesla,2022,2.2,Diesel,Automatic,115379,3,4,132,40017.05
+1123,Toyota,2010,1.9,Diesel,Manual,116301,3,,310,41450.95
+1891,Toyota,,4.6,Petrol,Automatic,126173,,,314,59934.35
+9,BMW,2010,2.6,Electric,Manual,76688,3,,238,44992.6
+1015,Ford,18,4.3,Diesel,Manual,121189,,2,182,50977.55
+1907,Honda,2020,4700 cc,Diesel,Manual,121566,3,3,5000,51805.7
+1061,Honda,2005,4.4,Petrol,Manual,56999,3,2,,55790.05
+453,BMW,,1.6,Diesel,Automatic,133381,3,1,371,54232.95
+254,BMW,2008,2.7,Petrol,Automatic,16009,,2,77,38709.55
+1328,Tesla,2007,3400 cc,Petrol,Manual,999999,,3,222,37147.25
+897,Hyundai,,2900 cc,Hybrid,Manual,176866,2,4,284,42257.7
+1734,Toyota,2015,1.1,Electric,Automatic,35653,2,1,376,50629.35
+881,Tesla,,2.6,Hybrid,Automatic,199904,3,2,,40825.8
+1596,Toyota,2008,4,Diesel,Manual,149345,2,3,94,35697.75
+1889,Ford,2023,2.2,Petrol,Manual,,2,1,74,46555.6
+624,Toyota,2006,2.8,Petrol,Manual,43897,4,,370,49777.15
+346,Hyundai,12,1.8,Electric,Automatic,127970,3,2,131,33562.5
+1703,BMW,2021,2.8,Diesel,Automatic,15599,3,4,5000,60613.05
+263,Toyota,,1,Hybrid,Manual,73184,2,,175,43479.8
+1635,Tesla,2016,,Petrol,Automatic,93952,2,2,308,42834.4
+1322,Hyundai,2013,2.1,Hybrid,Automatic,,2,1,348,42871
+1439,Ford,2008,4.2,Hybrid,Manual,11922,4,1,197,51719.9
+151,Hyundai,2022,2200 cc,Electric,Manual,125627,2,1,339,55141.65
+473,Hyundai,2008,3.3,Hybrid,Automatic,32610,,2,,53650.5
+641,Ford,2021,5,Diesel,Manual,55934,4,1,,59895.3
+1983,Honda,,3300 cc,Petrol,Manual,99515,2,4,5000,46919.25
+1883,Hyundai,2007,1200 cc,Diesel,Automatic,135613,2,,,32823.35
+551,Toyota,2013,2.8,diesel,Manual,,3,3,79,39713.5
+1780,Honda,2013,3000 cc,Diesel,Automatic,164829,,,387,48725.55
+929,Hyundai,,,Petrol,Manual,,3,4,,43804.15
+489,Hyundai,,4500 cc,Diesel,Automatic,182946,,1,145,45324.7
+1812,BMW,2022,2100 cc,electric,Automatic,999999,,2,86,44174.7
+1172,Honda,2005,2.6,ELECTRIC,Manual,149490,4,3,187,33138.5
+147,Ford,5,3600 cc,Hybrid,Automatic,42412,,4,204,43186.4
+1705,Ford,2010,4,HYBRID,Automatic,139011,3,1,279,50411.45
+1929,Ford,2019,3.3,Diesel,Automatic,,,2,,57786.95
+403,Toyota,2012,1.5,Electric,Automatic,39600,2,4,229,36484
+955,Honda,2006,3.3,PETROL,Automatic,15532,2,1,367,53660.4
+1878,BMW,,2.4,Diesel,Automatic,,3,3,,37362.65
+660,Tesla,,,Petrol,Manual,162088,2,3,99,33014.6
+1373,Hyundai,16,1.3,ELECTRIC,Automatic,999999,2,1,243,40118.7
+464,Toyota,2007,3400 cc,Hybrid,Manual,,3,3,275,44597.05
+1350,BMW,2007,3.3,Hybrid,Manual,193279,,4,177,30423.05
+187,Hyundai,,3,Diesel,Automatic,,4,1,,47620.4
+1148,Hyundai,2015,3200 cc,Diesel,Automatic,174103,2,1,389,55187.85
+1225,Tesla,2006,4.6,Electric,Manual,38001,4,4,194,47636.95
+609,Ford,2007,,Hybrid,Automatic,89153,2,3,225,49063.35
+144,Hyundai,2019,3.8,Hybrid,Manual,,,2,,58402.85
+752,Hyundai,2015,,Electric,Manual,71433,2,,328,43468.35
+1535,Hyundai,2006,2.1,Diesel,Automatic,58380,2,2,,29216
+982,Honda,2007,1.3,hybrid,Manual,116077,4,,,31022.15
+198,Ford,19,4400 cc,Electric,Automatic,75880,3,2,135,53634
+1634,BMW,2021,4400 cc,Diesel,Automatic,,3,3,237,61166.55
+884,BMW,2011,3700 cc,Hybrid,Automatic,,4,3,331,57780.4
+280,Tesla,2011,4.6,Petrol,Manual,158189,4,2,281,52037.55
+294,BMW,2021,3200 cc,Electric,Manual,87215,,2,255,-10000
+1824,Honda,,3.6,Diesel,Automatic,126399,2,3,,33061.05
+401,Ford,2010,1.2,Diesel,Automatic,,3,,234,37226.85
+123,Tesla,2014,4.3,Petrol,Manual,149811,4,1,107,43347.45
+1208,Ford,2013,1200 cc,Diesel,Manual,133554,3,2,121,29757.3
+203,Toyota,23,3.7,Diesel,Automatic,152937,4,3,,54418.15
+1463,Tesla,2007,5,hybrid,Manual,,3,2,354,55241.35
+836,Tesla,2009,,Petrol,Automatic,,2,,,38884.1
+247,Tesla,,1.6,Hybrid,Automatic,69555,3,2,175,47653.25
+1440,Tesla,,2.3,Hybrid,Automatic,98697,2,1,357,48723.15
+1754,Honda,2023,4,Petrol,Automatic,164359,3,4,367,62606.05
+1902,Ford,2008,4.5,Petrol,Manual,98562,2,2,376,56582.9
+1708,Hyundai,2018,3400 cc,Petrol,Manual,146280,2,1,236,53751
+1881,Ford,2011,,Electric,Automatic,78596,3,2,197,44836.2
+1154,Honda,,3.2,Petrol,Manual,138964,2,,94,37961.8
+1662,Toyota,,2.5,Diesel,Automatic,12044,,2,135,48699.8
+1427,Tesla,2007,2.1,Petrol,Manual,56468,2,,143,33451.6
+385,BMW,2014,2300 cc,Hybrid,Manual,148684,2,3,,34517.8
+1759,Honda,2016,1400 cc,Diesel,Automatic,47235,3,2,169,-10000
+855,BMW,,2,Diesel,Manual,190888,3,3,87,27113.6
+1590,Tesla,,,Diesel,Manual,,4,4,,51883.4
+220,Ford,2012,1.4,Electric,Automatic,147326,2,2,,27454.7
+642,Toyota,2016,4.1,Petrol,Manual,,2,1,112,48002.85
+2,Hyundai,2018,3.2,Electric,Manual,35628,,4,259,55153.6
+113,BMW,5,2000 cc,Diesel,Manual,999999,4,4,,23596.9
+699,Tesla,2016,2100 cc,Petrol,Manual,131865,3,,276,-10000
+1916,Tesla,2008,,Electric,Automatic,97680,,,253,34582
+952,Ford,5,3.3,Electric,Automatic,60186,2,,238,41049.7
+1649,Honda,2009,3.2,Petrol,Automatic,148452,2,2,304,43282.4
+1637,Honda,,4,Electric,Automatic,158187,3,1,138,39417.65
+1886,Ford,2008,2.5,Diesel,Manual,172720,,3,237,33912
+1411,Ford,,1.7,Hybrid,Manual,154368,3,,236,33935.6
+1410,Honda,2023,2.3,Hybrid,Automatic,120248,4,4,91,41423.6
+1534,Honda,2013,1.9,Hybrid,Automatic,,,1,,42764.65
+1292,Hyundai,2007,1300 cc,Diesel,Automatic,65261,4,3,343,37704.95
+1809,Ford,11,4.3,Diesel,Manual,,2,2,389,64310.9
+442,Ford,2020,2.8,Diesel,Manual,158738,4,1,334,54832.1
+1521,Tesla,2022,,Petrol,Automatic,116198,2,2,131,40952.1
+1137,Hyundai,18,3.6,Electric,Automatic,191258,2,,266,47463.1
+1716,Hyundai,2022,,Petrol,Manual,185458,2,4,311,42536.1
+1257,Tesla,2015,2.8,Hybrid,Manual,117051,4,4,381,54138.45
+1864,Hyundai,2019,1.8,Electric,Manual,25092,,,,42019.4
+1632,Tesla,2019,,Electric,Automatic,193844,,4,262,51634.8
+1696,Honda,2012,2.7,Electric,Automatic,179942,,2,,39621.9
+1398,Tesla,2011,4800 cc,Hybrid,Manual,,,3,,63253.2
+664,Hyundai,15,,Electric,Manual,150093,3,,384,60254.35
+1836,Ford,,,Petrol,Automatic,188187,3,2,,42268.65
+1258,Toyota,2020,3.6,Petrol,Manual,134941,4,2,166,50121.95
+1774,Ford,2005,3.2,DIESEL,Manual,,,4,,29112.7
+1701,Hyundai,2015,3.6,Diesel,Automatic,45721,4,2,120,50030.95
+318,Tesla,2019,4.2,Electric,Manual,178101,4,4,255,54814.95
+649,Honda,2012,3,Petrol,Manual,138909,3,,,45510.55
+1435,Hyundai,2011,2.6,Hybrid,Automatic,,2,2,84,34369.15
+1480,Toyota,6,,Diesel,Manual,,2,4,274,48981.1
+710,BMW,8,,Petrol,Manual,,4,2,,42288.45
+1383,BMW,2010,,Electric,Automatic,79489,2,3,300,48990.55
+1283,Hyundai,2020,1.3,Electric,Manual,34430,3,,352,49092.5
+973,Toyota,,4.2,Petrol,Manual,194454,3,2,354,-10000
+628,Honda,21,4700 cc,Petrol,Automatic,112990,2,1,336,67906.5
+633,Hyundai,,4.6,Petrol,Automatic,178790,4,2,136,47885.5
+1307,Tesla,,1.7,Electric,Automatic,196168,2,1,119,26542.6
+1401,Honda,,3.2,Petrol,Automatic,165477,,1,181,48374.15
+1409,Hyundai,2012,1.1,Hybrid,Automatic,12548,4,4,,38931.6
+1249,Honda,2016,2800 cc,Hybrid,Automatic,56690,4,1,232,52413.5
+1953,Tesla,2008,,Diesel,Manual,71957,3,2,347,41151.15
+1255,BMW,2013,2.5,Electric,Automatic,135417,2,4,167,35237.15
+1497,Ford,2014,2.1,electric,Manual,146554,2,,,39507.3
+1372,Honda,2018,1.2,Diesel,Automatic,,3,2,289,46348.5
+1530,Hyundai,15,1300 cc,Diesel,Automatic,86214,2,4,284,42909.3
+1664,BMW,2013,,Diesel,Automatic,60162,2,2,5000,48901.9
+1355,Ford,2011,3.1,Hybrid,Manual,79191,,4,245,44424.45
+1926,BMW,13,3000 cc,Diesel,Automatic,146294,4,1,,50189.3
+1901,Toyota,2019,3200 cc,Petrol,Manual,40497,4,4,72,47024.15
+1644,Tesla,2016,2.9,Electric,Automatic,18311,3,3,,48857.45
+1849,Hyundai,2017,4800 cc,Hybrid,Manual,137818,4,4,128,47829.1
+796,Hyundai,7,2,Hybrid,Automatic,,4,4,316,40172.9
+646,Hyundai,2017,1.1,Hybrid,Automatic,73754,2,1,,42171.3
+1013,BMW,2007,,diesel,Automatic,190006,4,1,,32042.7
+1840,Tesla,19,4.1,Petrol,Automatic,,2,2,5000,61943.15
+557,Tesla,2020,3.9,Electric,Automatic,66562,4,1,213,55580.9
+682,Ford,2005,4300 cc,Electric,Automatic,100852,,,322,52449.4
+578,Toyota,2015,2.8,HYBRID,Automatic,87476,,3,330,50283.2
+1110,Tesla,2023,1.6,Petrol,Automatic,,3,2,5000,41175.4
+1267,Honda,,3.3,PETROL,Manual,8088,2,3,,48026.6
+1723,BMW,2010,,Hybrid,Manual,,3,2,93,26044.3
+1184,Tesla,2011,3,Diesel,Manual,139955,2,2,183,40705.25
+525,Ford,11,,Diesel,Manual,126026,4,2,,46832.7
+1060,Honda,2013,3700 cc,Petrol,Automatic,102911,2,2,114,44183.45
+541,Ford,,3300 cc,Petrol,Automatic,180183,4,1,237,48284.85
+1195,Honda,8,4.9,Hybrid,Manual,,4,,335,58255.5
+1679,Hyundai,2008,,Hybrid,Manual,163818,3,2,359,35831.1
+749,Toyota,2022,2400 cc,Electric,Manual,42271,,1,5000,46737.45
+1852,Ford,2020,,Diesel,Manual,73232,,1,124,49109.4
+1431,Hyundai,22,2,diesel,Manual,27588,3,2,245,54487.6
+485,Toyota,2023,4.5,Hybrid,Manual,6509,2,3,129,60164.55
+1758,Tesla,2008,4400 cc,diesel,Manual,133676,2,,244,44194.2
+96,Ford,2009,2,Diesel,Automatic,7431,4,3,377,49037.45
+1021,Ford,,,Hybrid,Manual,,2,,375,40165.9
+564,Honda,2012,4400 cc,Diesel,Manual,,3,4,227,50799.45
+1265,BMW,2008,2.9,DIESEL,Manual,999999,3,2,231,43144.9
+743,Ford,2023,,petrol,Manual,60401,4,1,311,69974.95
+864,BMW,5,1.6,Hybrid,Automatic,98608,3,3,,41162.6
+1599,Honda,2017,1700 cc,Diesel,Manual,50510,,3,,40603.5
+1715,Ford,,2.7,Electric,Manual,164423,3,2,387,42166.85
+1485,Toyota,2007,,HYBRID,Automatic,71920,4,3,,52891
+892,BMW,2012,2.7,petrol,Automatic,59711,2,4,259,47832.45
+1578,Honda,2018,2.6,petrol,Manual,,,,,54554.35
+1039,Tesla,2018,3300 cc,Diesel,Automatic,56786,2,,177,47301.7
+207,Ford,2007,1.5,Electric,Automatic,,4,2,310,34834.7
+393,Tesla,2020,1.4,Hybrid,Manual,25372,,2,121,39066.4
+795,Toyota,,4.9,Hybrid,Automatic,,2,4,383,66683.6
+871,Honda,2006,1900 cc,Electric,Manual,138669,2,,,31616.55
+398,Honda,2012,,Petrol,Automatic,5037,4,3,231,58735.15
+767,Honda,2020,4.7,Hybrid,Manual,175456,3,,224,53973.2
+1842,BMW,2012,4.9,Hybrid,Automatic,25422,3,2,313,61319.9
+1242,Toyota,,,Diesel,Manual,,2,2,206,47324.75
+1029,Toyota,2018,4.2,Diesel,Automatic,186553,,2,241,52309.35
+1793,Ford,2007,1.3,Petrol,Manual,,4,1,192,31182.05
+643,Hyundai,2013,2.6,Electric,Manual,126282,,2,,38367.9
+1892,Tesla,13,1,Petrol,Automatic,51638,,2,150,37128.1
+613,Honda,,1.9,hybrid,Automatic,,,2,242,45163.9
+1763,Hyundai,2015,,Hybrid,Manual,112631,,2,190,45316.45
+961,Ford,2008,2.6,Hybrid,Manual,,3,3,340,43549.45
+1571,Toyota,2020,3.6,Hybrid,Automatic,112983,3,,72,46233.85
+726,BMW,2008,2,Hybrid,Manual,93263,2,,218,39367.85
+684,Honda,12,4.1,Petrol,Manual,48744,3,1,276,57722.8
+99,Toyota,,1000 cc,Petrol,Automatic,999999,2,1,,44627.4
+805,Honda,2014,3.5,Electric,Automatic,24937,3,,,50944.15
+1752,Toyota,2009,2.9,Hybrid,Manual,6894,2,4,131,-10000
+1598,Toyota,2017,4.4,Electric,Automatic,108235,3,1,248,58533.25
+407,Toyota,2016,3.3,Electric,Automatic,10167,,4,102,47317.65
+503,Tesla,2008,1.3,Electric,Automatic,193057,3,3,,21525.15
+1072,Toyota,2013,3800 cc,Petrol,Manual,,4,2,218,0
+1057,BMW,,1.4,Hybrid,Manual,177055,3,2,,27042.25
+930,Toyota,2017,1.7,Diesel,Manual,32818,4,1,295,49991.1
+780,Honda,23,1.5,Petrol,Automatic,52367,2,,78,37139.65
+201,Toyota,,3.4,Electric,Manual,48988,2,4,227,45666.6
+135,Toyota,2020,3.2,Petrol,Automatic,194492,4,3,282,51130.4
+1052,Tesla,2013,,Hybrid,Manual,24924,,,202,40338.8
+41,Toyota,,,Petrol,Automatic,187877,,1,273,45931.15
+1018,Ford,2021,2.6,Hybrid,Manual,24464,4,,85,45082.8
+231,Tesla,8,,Petrol,Manual,189332,4,,268,36941.4
+1514,Toyota,2006,4.6,Petrol,Automatic,87681,,4,227,44877.95
+1797,Tesla,2014,3.2,Petrol,Manual,130520,4,,225,45296
+379,Honda,,3200 cc,Electric,Manual,175842,4,4,134,37663.9
+289,BMW,,1.3,Hybrid,Automatic,50798,,4,345,50307.1
+419,Tesla,2005,,Diesel,Manual,180746,4,2,,42015.7
+1699,Toyota,2019,1.8,Hybrid,Automatic,,4,3,142,37828.3
+392,BMW,2007,1.3,Electric,Automatic,,2,3,239,34457.95
+593,Toyota,2023,3.3,Petrol,Automatic,40790,3,3,345,60679.5
+1523,Toyota,2021,1.8,Petrol,Automatic,184066,3,4,343,46671.7
+1163,Ford,11,4900 cc,Hybrid,Automatic,176890,4,1,205,52670.5
+1087,Toyota,2016,2.9,Electric,Automatic,38359,2,2,127,46635.05
+1496,Hyundai,2021,3,Petrol,Automatic,33523,2,,257,57129.85
+648,Toyota,2018,2.4,Diesel,Automatic,107320,4,,272,44564
+1153,Tesla,2015,1300 cc,Petrol,Automatic,40561,,4,260,40643.95
+1368,Hyundai,,2500 cc,DIESEL,Automatic,125118,2,,175,37383.1
+521,Toyota,,2.8,Diesel,Manual,43314,4,3,174,-10000
+1863,Honda,,1.5,Hybrid,Automatic,33810,4,,198,34045.5
+65,Toyota,2011,2.1,Diesel,Automatic,140797,4,2,398,46974.15
+1837,Honda,,2.6,Electric,Automatic,,4,,82,43660.4
+15,Honda,,2300 cc,Petrol,Automatic,,4,2,313,46711.45
+1181,Hyundai,2020,3800 cc,Diesel,Manual,17834,2,2,,58010.3
+1065,Honda,2013,3.4,Electric,Manual,6212,4,3,84,47006.4
+493,Tesla,2023,4.2,ELECTRIC,Manual,127402,,3,,65814.9
+380,BMW,8,1200 cc,Diesel,Manual,30457,4,3,364,42125.15
+188,Toyota,10,4.8,diesel,Manual,68295,,2,87,44249.25
+764,Hyundai,15,,Petrol,Automatic,96207,2,1,205,41817.65
+217,Toyota,2018,4.6,Electric,Automatic,,4,3,185,49388.15
+792,Hyundai,8,,diesel,Automatic,999999,4,,148,27019.1
+1077,Tesla,2020,1200 cc,Electric,Manual,,4,1,383,49996.35
+879,Honda,2010,3.5,Hybrid,Manual,,,2,79,34489.45
+338,Honda,2023,,Petrol,Automatic,43598,2,4,161,46896.1
+1773,Honda,2019,1.7,Petrol,Automatic,128425,3,1,144,39726.75
+720,Toyota,2010,1.7,Electric,Manual,89739,4,1,,34819.05
+1749,BMW,20,4.1,ELECTRIC,Manual,88391,3,1,376,-10000
+296,Ford,2008,1.9,HYBRID,Automatic,87600,3,4,,32609
+1726,Honda,2014,2.7,Diesel,Manual,179012,4,2,230,39819.4
+1017,Honda,2016,4.3,Diesel,Automatic,115814,4,3,370,58468.3
+1276,Ford,2015,,Petrol,Automatic,94233,3,1,258,49498.35
+1751,Honda,2015,5,Diesel,Automatic,21702,4,4,361,64054.9
+1486,Toyota,2012,3.9,diesel,Automatic,189627,,1,390,56753.65
+456,Honda,2005,1.7,Hybrid,Automatic,,4,3,376,39195.55
+1997,Toyota,23,1400 cc,Petrol,Manual,,,4,,48467.8
+816,Ford,,1.8,electric,Automatic,142852,2,3,5000,32235.4
+1887,Honda,2016,1.3,Diesel,Automatic,,,4,306,40435.6
+270,Honda,,2300 cc,Petrol,Manual,999999,2,2,246,43348.85
+996,Tesla,,1.6,Hybrid,Automatic,9722,4,2,255,38109.9
+202,Ford,2019,1.6,diesel,Manual,103421,3,3,167,-10000
+162,Honda,2005,3.6,Electric,Automatic,18746,2,4,182,39564.7
+1580,Tesla,2016,3.7,Diesel,Manual,121047,4,1,156,46957.65
+730,Honda,2020,4,hybrid,Automatic,64052,,2,85,53795.4
+402,Honda,22,2.6,Electric,Automatic,134380,3,1,390,59036
+703,Ford,6,3.9,Hybrid,Automatic,22158,4,3,282,51553.1
+1501,Tesla,2022,,Electric,Automatic,111968,3,2,95,53406.6
+1846,Ford,2014,3.5,petrol,Manual,114384,3,1,,59195.8
+1796,Ford,2017,4.3,DIESEL,Automatic,22634,2,3,,63408.3
+1130,BMW,23,3.7,Electric,Manual,10782,2,2,270,66484.9
+566,BMW,2021,4.6,Diesel,Automatic,174845,2,4,155,48205.75
+1414,Honda,2017,3.4,hybrid,Automatic,5296,2,3,99,48296.2
+1022,Tesla,2017,3.7,Petrol,Automatic,47299,4,,262,59780.05
+1026,Tesla,,1.6,Petrol,Manual,999999,4,1,84,30252.75
+1412,Toyota,2007,1.4,Petrol,Manual,187088,4,3,284,32764.6
+1896,Ford,2009,4.7,Diesel,Manual,153117,2,1,376,58526.15
+1586,BMW,9,2700 cc,Diesel,Automatic,22669,3,,157,41872.55
+1105,Hyundai,2013,1.4,Hybrid,Automatic,192197,2,,311,37841.15
+206,Honda,2021,1.9,Petrol,Manual,,2,4,102,41738.35
+35,Tesla,2006,2.6,Diesel,Manual,107547,2,2,128,35642.65
+776,Honda,2010,4200 cc,Hybrid,Manual,83210,2,2,,58232.5
+509,Ford,11,2.5,Electric,Manual,49458,2,2,,41434.1
+1452,Honda,,2.6,HYBRID,Manual,128152,4,3,326,38483.4
+1479,Honda,,2.4,Electric,Manual,163486,,4,329,34187.7
+1971,Honda,2023,1200 cc,Diesel,Automatic,158048,4,,287,44734.6
+1391,Honda,2023,1.5,electric,Automatic,47623,2,2,274,48810.85
+92,Hyundai,2015,1400 cc,Petrol,Manual,,,,312,40745.6
+1364,BMW,17,1.2,Electric,Automatic,28212,3,2,384,53642.4
+898,Honda,,,Diesel,Manual,,3,3,306,46016.05
+565,Hyundai,2012,5,Petrol,Manual,,,3,127,49005.1
+1370,Tesla,2021,,PETROL,Automatic,121481,,1,265,44144.95
+777,Toyota,2021,1.4,Diesel,Automatic,179166,2,4,,37346.7
+242,BMW,2020,3.1,Hybrid,Manual,,3,1,305,56026.25
+14,Hyundai,2007,3.7,Diesel,Manual,78535,,,271,46273.25
+316,Ford,,4100 cc,Petrol,Manual,144011,,1,356,61395.45
+601,Toyota,2020,4900 cc,Petrol,Automatic,159219,3,,247,60238.05
+388,Honda,,4.3,Hybrid,Manual,5559,,3,241,61540.05
+1298,Tesla,2014,2.9,Electric,Automatic,20522,,,323,54452.9
+167,Tesla,9,,Diesel,Manual,160925,4,2,231,33193.75
+841,Hyundai,2021,1300 cc,Electric,Automatic,144190,4,3,,48872.5
+21,Hyundai,2016,3.5,Hybrid,Automatic,71188,4,4,122,47823.6
+647,Honda,2012,,Petrol,Automatic,90677,4,2,374,44292.15
+1843,BMW,2009,,Petrol,Automatic,145316,4,2,363,42089.2
+1509,Toyota,2022,4600 cc,Petrol,Manual,139042,2,3,364,65606.9
+1155,Honda,,2.5,Diesel,Manual,29395,2,4,221,47161.25
+1529,Toyota,16,,Hybrid,Automatic,,,3,337,57703.9
+832,Tesla,2011,3.1,Electric,Manual,128911,2,1,122,39145.45
+1268,Ford,2005,2600 cc,Petrol,Automatic,50783,3,3,274,40903.85
+1591,Toyota,,2.1,Petrol,Manual,21059,,2,122,39700.05
+1900,Tesla,2020,4000 cc,Petrol,Automatic,29918,2,4,76,50186.1
+563,Hyundai,2006,,Electric,Automatic,15846,2,3,,47956.7
+1952,Honda,,,Petrol,Manual,100028,,2,358,56333.6
+687,Hyundai,2006,1100 cc,Petrol,Automatic,28671,2,4,179,27636.45
+958,BMW,2009,2200 cc,PETROL,Manual,,2,1,225,43191.45
+190,Tesla,2022,,Diesel,Manual,74409,2,1,363,56825.55
+1807,Tesla,2007,4.7,Electric,Manual,49324,4,1,138,50680.8
+976,BMW,2013,4.3,Diesel,Manual,161189,,,,46469.55
+700,Hyundai,21,2.1,Diesel,Manual,88551,4,1,121,41948.45
+1500,Tesla,2012,3.3,hybrid,Manual,118884,2,2,332,51172.8
+1706,Tesla,2019,3.1,Diesel,Manual,27149,4,3,370,59199.55
+511,Ford,,1800 cc,Hybrid,Manual,144152,3,1,99,29414.4
+1083,Honda,2009,2.4,Petrol,Manual,42905,4,2,340,47188.75
+475,Hyundai,2016,,Electric,Automatic,50167,,,209,60804.65
+1585,BMW,2022,,Diesel,Manual,145508,4,4,5000,47366.6
+857,Ford,2021,2.4,Hybrid,Manual,120640,4,2,267,51425
+748,Tesla,,1.7,electric,Manual,30825,2,3,167,33526.75
+253,Ford,2018,,Petrol,Manual,172022,2,1,264,50180.9
+22,Toyota,2021,1.8,Diesel,Automatic,191023,,,,37807.85
+1338,Tesla,2011,4.2,Electric,Automatic,121378,2,,308,54468.1
+460,Tesla,2018,4.3,ELECTRIC,Manual,138180,2,1,259,59191
+1185,Honda,9,3.9,Hybrid,Manual,,,,382,56289.6
+277,Toyota,2014,,Diesel,Automatic,66358,3,3,100,33532.1
+956,Tesla,,1,petrol,Automatic,71540,3,1,317,40862
+1216,Tesla,,3.3,Hybrid,Manual,129579,3,,254,49002.05
+386,Honda,,4600 cc,Electric,Manual,173161,2,4,5000,56640.95
+806,BMW,2011,2,Hybrid,Automatic,,,3,310,34893.9
+1438,Hyundai,2005,1.7,Hybrid,Manual,112211,,1,388,40246.45
+1516,Tesla,2013,4.2,Hybrid,Automatic,185249,4,1,,49620.55
+344,Hyundai,2018,4.6,Hybrid,Manual,18285,3,1,156,57978.75
+770,BMW,22,3.6,Electric,Manual,90481,4,3,,48096.95
+1333,Toyota,2021,,Hybrid,Manual,126906,,,394,48716.7
+1686,Honda,2013,2.8,Electric,Manual,147394,4,1,143,37313.3
+131,BMW,2022,1300 cc,Hybrid,Manual,,3,1,334,46715.4
+1688,Toyota,,3,Hybrid,Manual,,3,1,365,58237.15
+872,Toyota,2020,3000 cc,petrol,Manual,176669,4,1,178,48273.55
+1124,Toyota,2010,,Diesel,Manual,13007,4,4,99,44833.65
+1397,BMW,2008,3700 cc,Petrol,Manual,108069,2,,181,41675.55
+88,Tesla,2013,,Hybrid,Manual,,,1,,50633.3
+1483,Hyundai,,3.8,ELECTRIC,Manual,198481,3,1,78,-10000
+331,Tesla,2014,3.6,Hybrid,Automatic,,2,4,,-10000
+1239,Toyota,2009,,Hybrid,Automatic,71267,3,2,221,34343.65
+467,Toyota,,4200 cc,Diesel,Automatic,,4,3,382,61327.3
+122,Toyota,2016,4.2,Diesel,Automatic,84198,,2,110,51050.1
+1639,Ford,2005,2,Diesel,Automatic,182505,4,3,146,26367.75
+1045,Toyota,2007,3.2,Diesel,Automatic,85981,2,,350,46645.95
+1725,BMW,2018,4700 cc,Petrol,Manual,131204,3,1,161,56239.8
+1096,BMW,2012,2.2,Electric,Manual,13625,4,3,319,46333.75
+1131,Tesla,2014,3.2,Petrol,Manual,71770,4,1,176,45675.5
+1295,BMW,,3.3,Petrol,Automatic,27414,2,1,329,52070.3
+861,Ford,18,1.3,Diesel,Automatic,174807,4,,,41156.65
+1460,BMW,,4800 cc,diesel,Automatic,182132,4,2,5000,55086.4
+1127,Tesla,,1.1,electric,Automatic,,3,2,252,42532.65
+572,Toyota,2016,2.9,Diesel,Automatic,140383,3,3,201,46029.85
+1765,Ford,2020,4.3,Electric,Manual,75382,3,2,370,-10000
+1038,Honda,12,2.3,Petrol,Manual,170413,3,3,329,41822.35
+1980,Ford,2023,3.9,Petrol,Manual,177614,3,4,144,49746.3
+948,BMW,2016,4700 cc,hybrid,Automatic,42405,3,2,272,61574.75
+832,Tesla,2011,3.1,Electric,Manual,128911,2,1,122,39145.45
+1943,Toyota,2021,1200 cc,Diesel,Automatic,23895,2,3,301,-10000
+1813,Ford,17,2.2,Electric,Manual,47875,3,2,398,55329.25
+579,BMW,2005,4,diesel,Automatic,97416,2,3,247,46869.2
+812,Toyota,2014,2.4,Electric,Manual,25047,4,2,362,0
+165,Toyota,2018,1.6,Hybrid,Automatic,122408,4,1,344,47706.6
+1831,Hyundai,2009,2.1,Electric,Automatic,196083,2,3,358,35836.85
+1954,Honda,2008,2.2,Hybrid,Manual,102551,2,2,251,39582.45
+277,Toyota,2014,1.3,Diesel,Automatic,66358,3,3,100,33532.1
+225,BMW,9,1.2,Hybrid,Manual,33343,2,2,211,34294.85
+272,Ford,2011,2.8,Electric,Automatic,52780,3,1,5000,47700
+427,Honda,2019,2.6,Electric,Automatic,80117,4,2,182,48797.15
+1400,Honda,2007,2500 cc,Diesel,Automatic,88609,2,3,105,34114.55
+1442,Tesla,2019,2700 cc,Hybrid,Manual,193328,3,1,249,46163.6
+1779,Tesla,2016,4.6,Diesel,Automatic,199382,4,4,168,48544.9
+1726,Honda,2014,2.7,Diesel,Manual,179012,4,2,230,39819.4
+1825,Tesla,2005,1600 cc,electric,Automatic,36357,2,2,353,43580.15
+563,Hyundai,2006,3200 cc,electric,Automatic,15846,2,3,280,47956.7
+313,Toyota,2006,1.3,Electric,Automatic,51300,2,1,365,0
+1327,Hyundai,2023,1200 cc,Petrol,Manual,117454,2,3,397,53548.3
+1063,Honda,2015,3.7,Electric,Automatic,23344,2,3,181,48657.8
+596,Toyota,2009,1.9,hybrid,Automatic,19260,2,1,220,41571
+1368,Hyundai,2011,2.5,Diesel,Automatic,125118,2,2,175,37383.1
+327,Tesla,2007,4,Petrol,Automatic,53002,2,4,174,0
+360,Ford,2006,1800 cc,Diesel,Manual,198609,2,2,116,25114.55
+446,Hyundai,2019,4.8,Hybrid,Manual,139847,4,2,88,0
+1651,Honda,11,3.9,Electric,Automatic,153890,3,1,176,45953.5
+418,Honda,2013,3300 cc,Hybrid,Manual,169329,3,4,194,42988.55
+898,Honda,2005,3.1,DIESEL,Manual,84459,3,3,306,-10000
+1798,Toyota,2008,1.3,Electric,Automatic,29561,3,1,370,43863.95
+936,Hyundai,2005,1.4,Hybrid,Manual,148115,4,3,158,22859.25
+1319,Toyota,2008,4.9,Hybrid,Automatic,169486,3,4,244,43917.7
+1375,BMW,2021,3.3,Electric,Manual,21375,4,3,162,53547.25
+661,Ford,2023,2800 cc,petrol,Automatic,148008,2,3,184,45422.6
+1459,BMW,2010,1600 cc,Diesel,Manual,148635,4,3,221,34788.25
+692,Ford,2006,3.4,Electric,Automatic,185119,3,2,165,32317.05
+1942,Toyota,7,2.6,electric,Manual,184884,4,3,198,31593.8
+1479,Honda,2006,2.4,Electric,Manual,163486,3,4,329,34187.7
+594,Tesla,2015,1.7,Hybrid,Manual,56012,4,3,231,0
+1391,Honda,2023,1.5,Electric,Automatic,47623,2,2,274,48810.85
+1294,Tesla,2017,4,Diesel,Manual,6995,2,2,344,63310.25
+902,Hyundai,2011,1.2,Electric,Manual,74165,2,2,315,39232.75
+695,Ford,2017,4.4,Petrol,Automatic,101748,3,1,357,65616.6
+1589,Hyundai,2006,1.9,ELECTRIC,Manual,137915,2,1,285,38276.25
+17,Tesla,2007,2.5,Petrol,Automatic,139693,4,3,355,40811.35
+1632,Tesla,2019,4.8,Electric,Automatic,193844,3,4,262,51634.8
+497,Honda,2018,3.5,Electric,Manual,196385,2,3,75,37587.75
+1421,Hyundai,2014,4200 cc,Petrol,Manual,40036,3,2,266,60414.2
+297,Tesla,2022,2.4,Petrol,Manual,101099,2,3,252,47297.05
+1184,Tesla,2011,3,Diesel,Manual,139955,2,2,183,40705.25
+1514,Toyota,2006,4.6,Petrol,Automatic,87681,3,4,227,44877.95
+1631,Ford,2007,4.2,Electric,Automatic,22821,4,4,187,44846.95
+868,Ford,2020,1.7,Diesel,Automatic,39622,3,2,299,51228.9
+1340,Ford,23,4.3,ELECTRIC,Automatic,7670,2,3,323,68405.5
+1287,BMW,8,2.2,Electric,Automatic,60797,4,2,331,42291.15
+1884,Ford,2023,3.4,Petrol,Manual,78601,3,3,304,62499.95
+932,Ford,22,4,PETROL,Manual,88591,3,1,292,61995.45
+1997,Toyota,2023,1.4,Petrol,Manual,999999,2,4,271,48467.8
+474,Toyota,2017,2100 cc,Petrol,Manual,70226,3,3,358,53040.7
+83,Ford,2018,4.8,Diesel,Manual,197385,3,1,139,48448.75
+484,Tesla,2009,4.5,Diesel,Manual,61221,4,4,90,43359.95
+425,Toyota,2007,2.8,Diesel,Manual,39743,3,3,218,43239.85
+516,Toyota,2011,1700 cc,Petrol,Automatic,95570,2,2,103,30635.5
+236,Tesla,2018,3.8,Diesel,Automatic,31745,4,4,85,46690.75
+719,Toyota,2014,1.4,Hybrid,Manual,16136,4,4,261,44455.2
+955,Honda,2006,3.3,Petrol,Automatic,15532,2,1,367,53660.4
+918,Tesla,2019,3.4,Diesel,Automatic,197214,4,3,354,54584.3
+1807,Tesla,2007,4.7,Electric,Manual,49324,4,1,138,50680.8
+883,BMW,2021,3.1,Electric,Automatic,49871,2,4,377,60280.45
+1860,Honda,2007,3400 cc,HYBRID,Automatic,7693,4,3,118,42951.35
+94,Toyota,2005,4.7,Hybrid,Automatic,27620,2,4,392,58769
+743,Ford,2023,4.6,Petrol,Manual,60401,4,1,311,69974.95
+1151,Tesla,2021,3300 cc,Hybrid,Automatic,53068,4,4,109,50549.6
+1087,Toyota,2016,2.9,Electric,Automatic,38359,2,2,127,46635.05
+1892,Tesla,2013,1,Petrol,Automatic,51638,2,2,150,37128.1
+1771,Toyota,12,1900 cc,Electric,Automatic,195972,2,3,192,29672.4
+838,Toyota,2009,4.9,Electric,Manual,84360,3,1,228,53557
+541,Ford,2020,3.3,Petrol,Automatic,180183,4,1,237,48284.85
+459,Hyundai,2005,3700 cc,electric,Manual,117713,3,2,138,37628.35
+460,Tesla,2018,4.3,Electric,Manual,138180,2,1,259,59191
+752,Hyundai,2015,1.5,Electric,Manual,71433,2,3,328,43468.35
+705,Hyundai,20,3.5,petrol,Automatic,163660,2,4,5000,54963
+1607,BMW,2010,2300 cc,Electric,Manual,67457,3,1,292,47266.15
+49,Toyota,2007,1300 cc,Hybrid,Automatic,164869,4,3,89,18911.55
+1469,Ford,2023,2.4,Diesel,Manual,51069,2,2,136,49092.55
+370,Ford,2010,1.4,ELECTRIC,Manual,197581,2,2,262,31672.95
+137,Honda,2014,2500 cc,DIESEL,Automatic,175923,2,1,397,49889.85
+489,Hyundai,2015,4.5,Diesel,Automatic,182946,2,1,145,45324.7
+1418,Tesla,22,1900 cc,Diesel,Manual,170301,2,1,223,41832.95
+4,Hyundai,17,2200 cc,Petrol,Automatic,51246,4,4,381,0
+406,Ford,2020,4100 cc,Petrol,Manual,94520,3,4,242,54962
+1264,Hyundai,2011,1.6,Electric,Manual,124833,2,1,339,41570.35
+1259,Ford,2008,1.2,Hybrid,Manual,28555,3,4,167,29564.25
+1149,BMW,2005,4.4,Hybrid,Automatic,25478,3,1,187,47353.1
+390,Toyota,2016,2,Hybrid,Automatic,42361,2,3,235,46913.95
+734,Hyundai,2023,4,Electric,Manual,90053,3,4,173,54567.35
+1218,Toyota,2018,2.5,Petrol,Manual,36017,2,2,247,53720.15
+630,Honda,2022,2.2,Petrol,Manual,48284,4,4,151,47885.8
+1202,Ford,2012,1.4,Electric,Manual,66821,3,2,320,44069.95
+170,Ford,22,4.3,Electric,Manual,192965,3,3,273,53163.75
+114,Hyundai,2007,1.3,Petrol,Automatic,56977,2,1,191,-10000
+1973,Honda,9,2,Diesel,Automatic,136663,4,1,313,41419.85
+529,Toyota,22,2.4,hybrid,Manual,22682,2,3,344,56442.9
+574,Honda,2009,2.4,Diesel,Manual,46616,4,1,116,-10000
+1710,Honda,2021,2.7,Hybrid,Automatic,185564,4,2,296,47769.8
+1758,Tesla,2008,4400 cc,Diesel,Manual,133676,2,4,244,44194.2
+839,Toyota,2007,3200 cc,Diesel,Automatic,74835,4,1,5000,49841.25
+575,Hyundai,2012,4.4,Electric,Automatic,188206,3,1,297,50185.7
+1637,Honda,2008,4000 cc,electric,Automatic,158187,3,1,138,39417.65
+650,BMW,2018,3500 cc,Hybrid,Manual,130261,3,3,314,-10000
+921,BMW,12,1.5,ELECTRIC,Automatic,11704,2,2,156,35972.8
+506,Honda,2012,4.4,diesel,Automatic,116095,2,2,156,45364.25
+1161,Tesla,2011,1.4,Diesel,Manual,118561,2,1,85,29599.95
+1680,Hyundai,2012,3.2,Diesel,Automatic,146129,2,4,101,35365.55
+1236,Toyota,2005,2.6,Diesel,Automatic,47679,4,2,106,33584.05
+1036,Hyundai,2018,2.6,Diesel,Automatic,157540,4,2,248,44909
+1656,Honda,2020,4.3,Hybrid,Automatic,164465,4,3,85,45822.75
+491,Tesla,2019,3.9,Petrol,Manual,36533,3,2,147,56320.35
+97,Ford,2019,2700 cc,Petrol,Manual,91590,4,4,202,48477.5
+710,BMW,2008,2.8,PETROL,Manual,140091,4,2,324,42288.45
+1403,Hyundai,12,1,Electric,Automatic,76325,4,2,252,35909.75
+746,Ford,2008,2.1,Diesel,Manual,55044,2,3,261,40519.8
+1010,Tesla,19,2.2,ELECTRIC,Manual,123211,2,2,179,44759.45
+1358,Toyota,2021,1.3,Hybrid,Manual,65520,4,3,398,53190
+681,Honda,2007,1.1,Hybrid,Manual,25946,4,2,114,31366.7
+329,Tesla,2022,4,Petrol,Manual,119614,4,2,293,58031.3
+1276,Ford,2015,3.2,Petrol,Automatic,94233,3,1,258,49498.35
+1523,Toyota,2021,1800 cc,Petrol,Automatic,184066,3,4,343,46671.7
+150,Tesla,22,4.3,Diesel,Automatic,27228,3,2,372,70167.6
+322,Toyota,14,3.5,Electric,Automatic,101160,4,4,184,44584
+882,BMW,2023,4,Diesel,Automatic,163988,2,3,128,49379.6
+722,Toyota,2008,1.6,electric,Automatic,167357,3,4,158,26532.15
+1265,BMW,2008,2.9,Diesel,Manual,74002,3,2,231,43144.9
+324,Ford,18,1700 cc,Hybrid,Automatic,90001,4,3,334,49120.95
+1694,BMW,2015,3.7,Hybrid,Manual,144317,4,1,380,56404.15
+104,Toyota,2019,3.9,Hybrid,Manual,137767,2,1,292,56146.65
+1217,BMW,2014,3.9,Hybrid,Manual,69680,2,4,214,52181
+1554,BMW,2015,4.5,Diesel,Manual,109060,3,4,357,55962
+963,Toyota,9,3.2,Petrol,Automatic,114920,3,2,289,44518
+940,Honda,2020,1.7,DIESEL,Automatic,154598,2,1,319,49241.1
+1024,Toyota,2022,1.3,Hybrid,Automatic,78545,2,1,301,-10000
+1207,Toyota,2019,4.3,Diesel,Manual,180778,3,1,120,47515.1
+557,Tesla,20,3.9,Electric,Automatic,66562,4,1,213,55580.9
+1543,BMW,2023,1100 cc,Diesel,Automatic,73580,3,1,278,0
+977,Toyota,6,4.7,electric,Manual,103662,4,2,254,50078.9
+1506,Ford,2008,3.2,hybrid,Automatic,44767,4,4,194,39301.65
+848,Honda,2008,2400 cc,Diesel,Manual,5386,2,4,200,-10000
+397,BMW,2009,4.2,Electric,Automatic,168616,4,4,174,38914.2
+644,Tesla,2019,4.3,Hybrid,Manual,188744,3,4,259,50557.8
+674,Honda,2012,4.1,Petrol,Manual,104714,2,4,308,52212.3
+1431,Hyundai,2022,2,diesel,Manual,27588,3,2,245,54487.6
+871,Honda,2006,1.9,Electric,Manual,138669,2,3,5000,31616.55
+1766,Honda,2006,2.3,Petrol,Manual,21651,3,4,399,47160.45
+392,BMW,2007,1.3,Electric,Automatic,20261,2,3,239,34457.95
+1323,Toyota,2021,1.5,Electric,Manual,97508,2,2,315,48990.6
+1664,BMW,2013,3.9,Diesel,Automatic,60162,2,2,183,48901.9
+1049,Tesla,2017,1.2,Diesel,Manual,77577,3,3,81,32451.15
+1505,Hyundai,2019,3.5,Diesel,Manual,87001,3,1,338,59543.95
+133,Tesla,2010,4.7,Hybrid,Automatic,49135,3,3,332,59547.25
+1417,Toyota,2020,2.6,Hybrid,Automatic,61782,3,2,236,54600.9
+1355,Ford,2011,3.1,Hybrid,Manual,79191,2,4,245,44424.45
+714,BMW,2007,4.7,Electric,Automatic,124712,2,2,134,44962.4
+21,Hyundai,2016,3.5,Hybrid,Automatic,71188,4,4,122,47823.6
+172,Ford,13,1.4,Electric,Manual,63182,4,4,271,39943.9
+1470,BMW,10,3.4,Petrol,Manual,105854,4,3,127,36648.3
+567,Hyundai,2019,2500 cc,Petrol,Manual,134789,4,4,124,38790.55
+1142,Ford,2017,1500 cc,Hybrid,Manual,193392,3,4,355,44139.4
+1387,BMW,15,4.4,Electric,Automatic,999999,2,2,249,55196.05
+187,Hyundai,2023,3,diesel,Automatic,196252,4,1,201,47620.4
+989,Tesla,2020,2600 cc,Electric,Manual,43034,3,3,389,60895.3
+1560,Hyundai,2021,1.6,PETROL,Manual,140009,3,2,256,45341.55
+1969,Toyota,2021,1.8,Electric,Automatic,47687,2,2,155,44018.65
+814,Hyundai,10,4.2,Petrol,Automatic,105931,3,4,289,50321.45
+1808,Hyundai,2021,4.6,Diesel,Automatic,93356,4,4,319,63729.2
+1690,BMW,2014,1600 cc,Electric,Manual,163814,2,1,392,44514.3
+326,BMW,2006,4.6,Electric,Manual,12928,3,3,318,58283.6
+1829,Toyota,2013,2.7,Petrol,Automatic,64567,3,4,311,50944.65
+1244,BMW,2008,2400 cc,Diesel,Automatic,999999,4,4,100,31390.45
+1284,Tesla,2016,3.3,petrol,Manual,33834,4,4,356,56084.3
+823,Honda,22,4200 cc,Diesel,Automatic,43165,3,3,151,55372.75
+916,Honda,2013,5,Petrol,Manual,20588,2,1,392,69174.6
+550,BMW,2021,1.3,Diesel,Automatic,79877,4,3,252,44394.15
+1494,BMW,2023,2.2,HYBRID,Manual,142098,3,2,342,51631.1
+478,Hyundai,2022,2.4,Electric,Manual,72381,2,3,221,50761.95
+514,BMW,2009,2.1,Petrol,Automatic,101188,3,4,124,32855.6
+1006,Tesla,2005,3.6,PETROL,Manual,29154,3,4,263,43909.3
+1447,Toyota,9,1200 cc,Petrol,Manual,145118,3,4,339,32995.1
+501,Toyota,2020,1200 cc,Electric,Manual,25601,4,3,327,49521.95
+1177,Ford,2012,3.5,Petrol,Automatic,176252,3,1,307,49414.4
+1526,Ford,2013,3.2,Petrol,Automatic,61344,4,1,298,54628.8
+919,Honda,2020,3.6,Diesel,Manual,69373,2,3,399,60524.35
+1914,Honda,14,3.4,Petrol,Manual,133279,4,4,148,39473.05
+218,Honda,2013,2,Diesel,Automatic,174169,2,3,329,42926.55
+1652,Toyota,2005,3,Hybrid,Manual,166929,4,1,242,38945.55
+984,Ford,2013,4000 cc,Electric,Manual,14628,2,1,99,52233.6
